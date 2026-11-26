@@ -313,6 +313,25 @@ async function prerenderRoute(browser, route) {
     const managed = document.querySelectorAll('meta[name="robots"][data-rh]');
     if (managed.length) document.querySelectorAll('meta[name="robots"]:not([data-rh])').forEach((el) => el.remove());
   });
+  // SCAPE_FIX_V2: keep exactly one of each SEO head tag (the last one Helmet wrote)
+  await page.evaluate(() => {
+    const keepLast = (sel) => {
+      const els = Array.from(document.head.querySelectorAll(sel));
+      els.slice(0, -1).forEach((el) => el.remove());
+    };
+    keepLast('title');
+    keepLast('meta[name="description"]');
+    keepLast('meta[name="keywords"]');
+    keepLast('meta[name="robots"]');
+    keepLast('link[rel="canonical"]');
+    ['og:title', 'og:description', 'og:url', 'og:image', 'og:type', 'og:site_name'].forEach((p) =>
+      keepLast(`meta[property="${p}"]`));
+    ['twitter:card', 'twitter:title', 'twitter:description', 'twitter:image'].forEach((n) =>
+      keepLast(`meta[name="${n}"]`));
+    const t = document.head.querySelector('title');
+    if (t) document.title = t.textContent;
+  });
+
   const finalPath = new URL(page.url()).pathname.replace(/\/+$/, '') || '/';
   if (finalPath !== route) {
     console.warn('  ! ' + route + ': redirected to ' + finalPath + ' - skipped (not a real page)');
@@ -391,6 +410,10 @@ async function run() {
       if (raw.includes('data-rh="true"')) console.warn('  ! dist/index.html already prerendered - run vite build first; shell fallback disabled');
       else { SHELL_HTML = raw; writeFileSync(shellPath, raw, 'utf-8'); console.log('✓ Saved clean app shell -> dist/app-shell.html'); }
     }
+  }
+  if (SHELL_HTML && !/name="robots"[^>]*noindex/.test(SHELL_HTML)) {
+    SHELL_HTML = SHELL_HTML.replace('</head>', '    <meta name="robots" content="noindex, follow" />\n  </head>');
+    writeFileSync(join(DIST_DIR, 'app-shell.html'), SHELL_HTML, 'utf-8');
   }
   await discoverSanityRoutes();
   const server = await startServer();

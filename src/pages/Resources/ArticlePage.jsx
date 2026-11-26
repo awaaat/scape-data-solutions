@@ -498,7 +498,7 @@ const ArticlePage = () => {
                 <div
                   ref={quartoBodyRef}
                   className={styles.quartoBody}
-                  dangerouslySetInnerHTML={{ __html: article.html }}
+                  dangerouslySetInnerHTML={{ __html: article.html.replace(/<meta[^>]*name=["']description["'][^>]*>/gi, '') }}
                 />
               ) : (
                 <PortableText

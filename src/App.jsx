@@ -1,6 +1,5 @@
 // src/App.jsx
 import { useEffect, useLayoutEffect, lazy, Suspense } from 'react';
-import { HelmetProvider } from 'react-helmet-async';
 import { Navigate, Route, BrowserRouter as Router, Routes, useLocation } from 'react-router-dom';
 import styles from './App.module.css';
 import ErrorBoundary from './components/ErrorBoundary/ErrorBoundary';
@@ -516,11 +515,9 @@ if (typeof window !== 'undefined' && 'scrollRestoration' in window.history) {
 
 function App() {
     return (
-        <HelmetProvider>
-            <Router unstable_useTransitions={false}>
+        <Router unstable_useTransitions={false}>
                 <AppContent />
             </Router>
-        </HelmetProvider>
     );
 }
 
