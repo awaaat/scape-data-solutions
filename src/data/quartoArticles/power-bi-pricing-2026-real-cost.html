@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>power-bi-pricing-2026-real-cost</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="power-bi-pricing-2026-real-cost_files/libs/clipboard/clipboard.min.js"></script>
+<script src="power-bi-pricing-2026-real-cost_files/libs/quarto-html/quarto.js" type="module"></script>
+<script src="power-bi-pricing-2026-real-cost_files/libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="power-bi-pricing-2026-real-cost_files/libs/quarto-html/popper.min.js"></script>
+<script src="power-bi-pricing-2026-real-cost_files/libs/quarto-html/tippy.umd.min.js"></script>
+<script src="power-bi-pricing-2026-real-cost_files/libs/quarto-html/anchor.min.js"></script>
+<link href="power-bi-pricing-2026-real-cost_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="power-bi-pricing-2026-real-cost_files/libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="power-bi-pricing-2026-real-cost_files/libs/bootstrap/bootstrap.min.js"></script>
+<link href="power-bi-pricing-2026-real-cost_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="power-bi-pricing-2026-real-cost_files/libs/bootstrap/bootstrap-72e56b457523a0690d5c1d29925df435.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+
+
+<link rel="stylesheet" href="../styles.css">
+</head>
+
+<body class="fullcontent quarto-light">
+
+<div id="quarto-content" class="page-columns page-rows-contents page-layout-article">
+
+<main class="content" id="quarto-document-content">
+
+
+
+
+<p>In April 2025, Microsoft raised Power BI Pro from $10 to $14 per user per month, a 40% increase, and Premium Per User from $20 to $24, a 20% increase. That is according to a 2026 pricing breakdown from Toucan, and Microsoft’s own US pricing page now lists $14 and $24. For a 50-person team, the Pro change alone moves the annual bill from $6,000 to $8,400. The headline price is small. What changes the bill is who needs a licence, and when you outgrow per-user pricing.</p>
+<section id="the-tiers-in-plain-terms" class="level2">
+<h2 class="anchored" data-anchor-id="the-tiers-in-plain-terms">The tiers in plain terms</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Tier</th>
+<th>US price</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Power BI Desktop / free account</td>
+<td>Free</td>
+<td>Building reports on your own machine. You cannot share them.</td>
+</tr>
+<tr class="even">
+<td>Power BI Pro</td>
+<td>$14 per user per month, billed yearly</td>
+<td>Publishing, sharing and collaborating on reports.</td>
+</tr>
+<tr class="odd">
+<td>Premium Per User (PPU)</td>
+<td>$24 per user per month, billed yearly</td>
+<td>Premium features per person, such as larger models and advanced AI.</td>
+</tr>
+<tr class="even">
+<td>Fabric / Premium capacity</td>
+<td>Priced by capacity through Microsoft’s calculator</td>
+<td>Whole-organisation deployments, with viewing without per-user licences at F64 and above.</td>
+</tr>
+<tr class="odd">
+<td>Power BI Embedded</td>
+<td>Variable</td>
+<td>Putting reports inside your own application.</td>
+</tr>
+</tbody>
+</table>
+<p>Microsoft’s page states that you need to upgrade to Pro or Premium to share reports, and that a Pro licence is required to publish content to Fabric on Premium and Fabric capacity plans. Microsoft says report consumption without paid per-user licences applies to Fabric SKUs F64 and above and Premium capacity P1 and above.</p>
+</section>
+<section id="who-needs-a-licence" class="level2">
+<h2 class="anchored" data-anchor-id="who-needs-a-licence">Who needs a licence</h2>
+<p>This is where budgets slip. On Pro or PPU, the person who builds the report needs a paid licence, and so does every person who opens it. A free Desktop user can build, but cannot share. If you have 3 analysts and 60 managers who read reports, you are buying 63 licences, not 3.</p>
+</section>
+<section id="three-team-sizes" class="level2">
+<h2 class="anchored" data-anchor-id="three-team-sizes">Three team sizes</h2>
+<p>All figures are our arithmetic on Microsoft’s published US prices, billed yearly.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Users</th>
+<th>Pro per month</th>
+<th>Pro per year</th>
+<th>PPU per year</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>10</td>
+<td>$140</td>
+<td>$1,680</td>
+<td>$2,880</td>
+</tr>
+<tr class="even">
+<td>50</td>
+<td>$700</td>
+<td>$8,400</td>
+<td>$14,400</td>
+</tr>
+<tr class="odd">
+<td>200</td>
+<td>$2,800</td>
+<td>$33,600</td>
+<td>$57,600</td>
+</tr>
+</tbody>
+</table>
+<p>At some size, a capacity plan can become cheaper than per-user licensing, because viewers stop needing individual licences. Where that point falls depends on a capacity quote, which Microsoft prices through its Azure and Fabric calculator rather than a flat table, so we have not guessed a number. If your licence count runs into the hundreds, get that quote before renewing.</p>
+</section>
+<section id="pro-versus-premium-per-user" class="level2">
+<h2 class="anchored" data-anchor-id="pro-versus-premium-per-user">Pro versus Premium Per User</h2>
+<p>PPU costs $10 more per user per month than Pro. It suits people who need larger datasets, paginated reports or advanced AI features. Before you mix tiers in one team, check Microsoft’s licensing rules for who can view content published under each, because that decides whether PPU for a few builders is workable.</p>
+</section>
+<section id="copilot-costs-more-than-a-licence" class="level2">
+<h2 class="anchored" data-anchor-id="copilot-costs-more-than-a-licence">Copilot costs more than a licence</h2>
+<p>An independent 2026 guide (CASRAI) reports that Copilot features in Power BI need an F64 or larger Fabric capacity, or an equivalent Premium P1+ capacity. A plain Pro or PPU licence does not unlock them. If AI features are part of your reason for buying, price the capacity, not the seat, and verify the requirement with Microsoft.</p>
+</section>
+<section id="prices-outside-the-us" class="level2">
+<h2 class="anchored" data-anchor-id="prices-outside-the-us">Prices outside the US</h2>
+<p>Microsoft’s regional pages list Pro at CAD $19.00 and AU$21.00 per user per month, and Premium Per User at CAD $32.60 and AU$35.90, billed yearly and before tax. Regional prices change separately from the US ones, so use your own region’s page.</p>
+</section>
+<section id="costs-the-licence-page-does-not-show" class="level2">
+<h2 class="anchored" data-anchor-id="costs-the-licence-page-does-not-show">Costs the licence page does not show</h2>
+<p><strong>Building the reports.</strong> Licences are only the cost of running dashboards. A first dashboard project is a services cost. Our guide to <a href="../resources/data-analytics-cost-usa-uk-canada-australia">analytics costs across the US, UK, Canada and Australia</a> covers what consultants charge.</p>
+<p><strong>Product changes.</strong> Toucan reports four Microsoft deprecations in February 2026 with deadlines between April and August, including legacy Excel and CSV semantic models that stop refreshing without remediation. If your reports rely on older connections, budget time for rework.</p>
+<p><strong>Embedding.</strong> If you want customers to see dashboards inside your own product, per-user pricing usually does not fit, because your customers will not hold Power BI licences. Embedded is priced separately and variably, so model it on expected usage.</p>
+</section>
+<section id="how-to-estimate-your-own-bill" class="level2">
+<h2 class="anchored" data-anchor-id="how-to-estimate-your-own-bill">How to estimate your own bill</h2>
+<ol type="1">
+<li>List who builds, who reads, and who only needs a summary emailed or exported.</li>
+<li>Multiply paid seats by $14, or by $24 for any PPU users, then by 12.</li>
+<li>Get a capacity quote if your licence count runs into the hundreds or you need Copilot.</li>
+<li>Add the build and maintenance work, which is usually the larger number.</li>
+<li>Re-check Microsoft’s page at renewal. Prices rose 40% on Pro in April 2025.</li>
+</ol>
+<p>For a comparison with Tableau, see <a href="../resources/power-bi-vs-tableau-2026">Power BI vs Tableau in 2026</a>. To have someone size the licences and build the first reports, see our <a href="../resources/business-intelligence-consulting">business intelligence consulting</a> guide or <a href="../contact">contact us</a>.</p>
+</section>
+<section id="faq" class="level2">
+<h2 class="anchored" data-anchor-id="faq">FAQ</h2>
+<p><strong>How much does Power BI cost per user?</strong> $14 per user per month on Pro and $24 on Premium Per User, billed yearly, on Microsoft’s US page.</p>
+<p><strong>Is Power BI free?</strong> Power BI Desktop is free for building reports. Sharing needs Pro or Premium.</p>
+<p><strong>Do viewers need a licence?</strong> On Pro and PPU, yes. Viewers can read without a paid per-user licence only on Fabric F64 and above, or Premium P1 and above.</p>
+<p><strong>Why do some sites still say $10?</strong> That was the Pro price before April 2025. Older guides and some listings have not been updated.</p>
+<p><strong>Is Pro cheaper than Tableau?</strong> For a 50-person team with one builder, four explorers and 45 viewers, Pro is $8,400 a year against $11,016 for Tableau Cloud Standard, on list prices.</p>
+</section>
+<section id="sources" class="level2">
+<h2 class="anchored" data-anchor-id="sources">Sources</h2>
+<ul>
+<li><a href="https://www.microsoft.com/en-us/power-platform/products/power-bi/pricing">Microsoft: Power BI pricing (US)</a></li>
+<li><a href="https://www.microsoft.com/en-ca/power-platform/products/power-bi/pricing">Microsoft: Power BI pricing (Canada)</a></li>
+<li><a href="https://www.microsoft.com/en-au/power-platform/products/power-bi/pricing">Microsoft: Power BI pricing (Australia)</a></li>
+<li><a href="https://www.toucantoco.com/en/blog/power-bi-pricing">Toucan: Power BI pricing 2026, ISV cost breakdown</a></li>
+<li><a href="https://www.casrai.org/guides/power-bi-pricing">CASRAI: Power BI pricing guide</a></li>
+<li><a href="https://www.techtarget.com/searchbusinessanalytics/news/252497291/Microsoft-unveils-per-user-pricing-for-Power-BI-Premium">TechTarget: Microsoft unveils per-user pricing for Power BI Premium</a></li>
+</ul>
+</section>
+
+</main>
+<!-- /main column -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
