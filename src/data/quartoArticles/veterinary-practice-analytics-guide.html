@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>veterinary-practice-analytics-guide</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="veterinary-practice-analytics-guide_files/libs/clipboard/clipboard.min.js"></script>
+<script src="veterinary-practice-analytics-guide_files/libs/quarto-html/quarto.js" type="module"></script>
+<script src="veterinary-practice-analytics-guide_files/libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="veterinary-practice-analytics-guide_files/libs/quarto-html/popper.min.js"></script>
+<script src="veterinary-practice-analytics-guide_files/libs/quarto-html/tippy.umd.min.js"></script>
+<script src="veterinary-practice-analytics-guide_files/libs/quarto-html/anchor.min.js"></script>
+<link href="veterinary-practice-analytics-guide_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="veterinary-practice-analytics-guide_files/libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="veterinary-practice-analytics-guide_files/libs/bootstrap/bootstrap.min.js"></script>
+<link href="veterinary-practice-analytics-guide_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="veterinary-practice-analytics-guide_files/libs/bootstrap/bootstrap-72e56b457523a0690d5c1d29925df435.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+
+
+<link rel="stylesheet" href="../styles.css">
+</head>
+
+<body class="fullcontent quarto-light">
+
+<div id="quarto-content" class="page-columns page-rows-contents page-layout-article">
+
+<main class="content" id="quarto-document-content">
+
+
+
+
+<p>A veterinary practice can post rising revenue for years while quietly serving fewer animals. That is not a hypothetical. Federal price data and practice-level visit data now show it happening across the profession, and it changes what a practice should measure. Revenue totals, the number most owners check first, are the least reliable signal available. This guide draws on Bureau of Labor Statistics price data, transactional data from roughly 6,500 practices, Gallup surveys of pet owners and veterinarians, and AVMA economic reporting to show where veterinary revenue is really coming from, which numbers expose the gap, and what practices can do about it.</p>
+<section id="the-gap-between-what-practices-earn-and-what-they-deliver" class="level2">
+<h2 class="anchored" data-anchor-id="the-gap-between-what-practices-earn-and-what-they-deliver">The Gap Between What Practices Earn and What They Deliver</h2>
+<p>A November 2026 analysis in dvm360 by Enzo Campagnolo combined 29 years of Bureau of Labor Statistics price data with visit data from more than 6,000 Vetsource-connected practices and two national Gallup surveys. The <a href="https://www.dvm360.com/view/vet-bills-are-outpacing-inflation-here-s-what-that-s-doing-to-client-decisions">central finding</a> is a divergence between price and care delivered.</p>
+<p>From 1998 through 2021, veterinary service prices ran about 2.3 percentage points above general inflation in an average year. Then veterinary inflation reached 8.83 percent in 2022 and 9.44 percent in 2023, and kept climbing after general inflation cooled. By 2025, veterinary prices were up 47 percent since 2019, against 26 percent for consumer prices overall.</p>
+<p>Meanwhile, visits fell in every measured year from 2022 through 2025, by the analysis’s estimate roughly 57 million fewer than the 2021 peak would have predicted. Nominal spending on veterinary services rose 55.6 percent between 2019 and 2024, but after adjusting for price increases the growth in services actually delivered was only 12.6 percent. Put plainly, most of the apparent revenue growth is price, not more care.</p>
+<p>The author is careful to note that this analysis cannot prove price alone is driving the visit decline, since workforce shortages and reduced appointment capacity likely play a part. It is also an analysis of one profession-wide dataset, not a measurement of any single clinic. But it frames the question every practice should ask of its own data: how much of our growth is price, and how much is volume?</p>
+</section>
+<section id="what-the-visit-data-shows" class="level2">
+<h2 class="anchored" data-anchor-id="what-the-visit-data-shows">What the Visit Data Shows</h2>
+<p>Vetsource analyzed transactional data from nearly 6,500 practices and <a href="https://vetsource.com/blog/vetsource-outlines-path-to-stronger-client-relationships-and-practice-success/">reported that visits fell 3.1 percent per practice in 2025</a>, with wellness visits down 3.8 percent, an indication that clients are stretching the time between visits. IDEXX Practice Intelligence data, cited in a June 2026 <a href="https://catalystcouncil.org/wp-content/uploads/2026/06/Puppocalypse_Kitten-Craze_Expectations-Reset_FINAL.pdf">Catalyst Council research report</a>, put overall US clinical visits down another 1.0 percent in the first quarter of 2026.</p>
+<p>The <a href="https://www.avma.org/news/less-foot-traffic-veterinary-practices-spells-declining-revenue">AVMA’s reporting on earlier practice data</a> adds texture. Price increases had driven revenue growth since the second half of 2022. Active patients were down 1.9 percent per practice on average, with canine patients down 3.3 percent even as feline visits edged up 0.8 percent. Canine patients account for about 81 percent of practice revenue, so a shift in species mix matters financially. The largest category decline, about 7 percent, was in product-only visits, where an owner buys food or medication without an exam.</p>
+<p>National averages are not destiny. Vetsource has noted that its figure is a national average and that not every practice is losing visits. Bond Vet, a New York-based clinic group, stated in a January 2026 <a href="https://www.businesswire.com/news/20260106238775/en">press release</a> that it recorded 40 percent same-store visit growth over a trailing twelve months while the broader industry declined, a company-reported figure that should be read as such. The point for an independent practice is that your own visit trend may differ sharply from the average, and you will not know which side of it you are on without measuring.</p>
+</section>
+<section id="the-part-practices-can-actually-fix" class="level2">
+<h2 class="anchored" data-anchor-id="the-part-practices-can-actually-fix">The Part Practices Can Actually Fix</h2>
+<p>The most actionable finding in the dvm360 analysis is not about prices at all. It is about conversations. In a national <a href="https://news.gallup.com/poll/659057/pet-owners-skipped-declined-veterinary-care.aspx">PetSmart Charities and Gallup survey</a>, 52 percent of pet owners said they had skipped or declined needed veterinary care in the past year, and 71 percent of those named cost as the reason. Among owners who declined care because of cost, 73 percent said they were not offered a lower-cost alternative. Fewer than one in four pet owners (23 percent) said they had ever been offered a payment plan, and 64 percent said an interest-free, one-year payment plan for lifesaving care would let them at least double what they could afford to spend.</p>
+<p>On the other side of the exam table, a <a href="https://news.gallup.com/poll/700115/veterinarians-say-cost-main-driver-declined-care.aspx">separate Gallup survey of veterinarians</a> found 94 percent said clients’ financial considerations sometimes or often prevent them from providing recommended treatment. Research on spectrum-of-care behaviors found that veterinarians with 20 or more years of experience were less likely to offer options to clients with financial limits.</p>
+<p>Wellness visits are where the damage is concentrating. In 2023, declines were mostly in elective services such as surgery and dental visits, while wellness and sick visits barely moved. By 2025, wellness volume had fallen 3.8 percent, faster than overall visits. Clients appear to be protecting acute care and giving up preventive care first, which is the category with the biggest long-term payoff for the patient and the biggest risk of problems being caught late.</p>
+<p>A practice cannot see this in a revenue report. It can see it if it records what was recommended, what was declined, and whether a lower-cost option or payment plan was offered. Most practice management systems capture the estimate and the final invoice. Few make the gap between them easy to report.</p>
+</section>
+<section id="the-metrics-worth-building" class="level2">
+<h2 class="anchored" data-anchor-id="the-metrics-worth-building">The Metrics Worth Building</h2>
+<p>A veterinary practice can get most of the value from a short list, as long as each metric separates price from volume.</p>
+<ul>
+<li><strong>Visits per active patient</strong>, tracked monthly, split by visit type: wellness, sick, surgery, dental, and product-only.</li>
+<li><strong>Real revenue</strong>, meaning revenue adjusted for your own fee increases, shown next to nominal revenue. The gap between the two is the share of growth that came from price.</li>
+<li><strong>Active patient count and species mix</strong>, since canine patients carry most of the revenue in many practices.</li>
+<li><strong>Lapsing patients</strong>, defined using the <a href="https://avma.org/news/facing-economic-uncertainty-clients-delay-veterinary-visits">AVMA’s convention</a> of no visit in 14 to 18 months, ranked by past spend and wellness history so outreach goes to the most valuable lapsed clients first.</li>
+<li><strong>Wellness plan enrollment and compliance</strong>, as a direct measure of preventive care retention.</li>
+<li><strong>Estimate acceptance rate by tier</strong>, which requires recording whether a tiered or lower-cost option was presented.</li>
+<li><strong>Payment plan offer rate and uptake</strong>, because most clients report never being offered one.</li>
+<li><strong>New client acquisition against client attrition</strong>, so growth is not mistaken for retention.</li>
+</ul>
+</section>
+<section id="why-a-lapsing-patient-list-is-usually-the-first-win" class="level2">
+<h2 class="anchored" data-anchor-id="why-a-lapsing-patient-list-is-usually-the-first-win">Why a Lapsing-Patient List Is Usually the First Win</h2>
+<p>If a practice builds only one report, it should be the lapsing-patient list. The data is already in the practice management system: last visit date, species, past spend, vaccine due dates, and wellness history. The analysis is a join and a ranking. The output is a call list. In a profession where visits are falling and wellness visits are falling faster, a ranked list of clients who stopped coming is the shortest path from data to revenue.</p>
+<p>The harder step is closing the loop: recording which clients were contacted, what they said, and whether they returned, so the practice learns which outreach works. That feedback is what turns a report into a retention program.</p>
+</section>
+<section id="how-practice-analytics-gets-built" class="level2">
+<h2 class="anchored" data-anchor-id="how-practice-analytics-gets-built">How Practice Analytics Gets Built</h2>
+<p>Analytics for a veterinary clinic has the same two parts as any other practice. The first is a data foundation that pulls records from the practice management system, the pharmacy and diagnostics partners, and the marketing and phone tools into one consistent model with agreed definitions. The second is the analysis on top, from price-versus-volume dashboards to forecasts of which patients are likely to lapse. Skipping the first part is the most common reason dashboards go unused. Our guide to <a href="https://www.scapedatasolutions.com/services?category=data-engineering">data engineering and ETL services</a> explains what the foundation involves.</p>
+<p>The same price-versus-volume pattern is appearing in dentistry, where the ADA Health Policy Institute has described rising fees alongside softer demand, which we cover in our guide to <a href="https://www.scapedatasolutions.com/resources/dental-practice-analytics-guide">dental practice analytics</a>.</p>
+</section>
+<section id="client-data-and-privacy" class="level2">
+<h2 class="anchored" data-anchor-id="client-data-and-privacy">Client Data and Privacy</h2>
+<p>Veterinary records generally fall outside HIPAA, which covers human health care. That does not mean client data is unprotected. Client contact details and payment information raise their own obligations, and state privacy laws vary, so confirm your requirements with legal counsel. Whatever the legal minimum, ask any analytics provider how they store and restrict access to client records, whether they can work from de-identified or aggregated data, and how data is deleted when the engagement ends.</p>
+</section>
+<section id="what-it-costs-and-where-to-start" class="level2">
+<h2 class="anchored" data-anchor-id="what-it-costs-and-where-to-start">What It Costs and Where to Start</h2>
+<p>A focused first engagement, such as a price-versus-volume analysis or a lapsing-patient dashboard, typically costs $5,000 to $15,000, a range covered in our <a href="https://www.scapedatasolutions.com/resources/best-data-analytics-companies-usa">guide to choosing among data analytics companies in the USA</a>. The best first projects answer one concrete question, such as how much of last year’s growth came from price, and can be judged by whether they do.</p>
+<p>Scape Data Solutions delivers this work through its <a href="https://www.scapedatasolutions.com/veterinary-analytics">veterinary analytics</a> service. If you would like to talk through your practice management data, you can <a href="https://www.scapedatasolutions.com/contact">get in touch</a>. Medical groups face related problems with denials and missed appointments, covered in our guide to <a href="https://www.scapedatasolutions.com/resources/medical-practice-analytics-guide">medical practice analytics</a>.</p>
+</section>
+<section id="frequently-asked-questions" class="level2">
+<h2 class="anchored" data-anchor-id="frequently-asked-questions">Frequently Asked Questions</h2>
+<section id="why-are-veterinary-visits-declining" class="level3">
+<h3 class="anchored" data-anchor-id="why-are-veterinary-visits-declining">Why are veterinary visits declining?</h3>
+<p>Industry data points to several causes, including rising prices and clients stretching the time between visits. Analysts also note that workforce shortages and reduced appointment capacity likely contribute, and the available data cannot cleanly separate these factors.</p>
+</section>
+<section id="how-can-i-tell-whether-my-practice-is-growing-or-just-raising-prices" class="level3">
+<h3 class="anchored" data-anchor-id="how-can-i-tell-whether-my-practice-is-growing-or-just-raising-prices">How can I tell whether my practice is growing or just raising prices?</h3>
+<p>Compare nominal revenue to revenue adjusted for your own fee increases, and track visits per active patient alongside it. If revenue grows while visits and active patients fall, price is carrying the growth.</p>
+</section>
+<section id="what-is-a-lapsing-patient" class="level3">
+<h3 class="anchored" data-anchor-id="what-is-a-lapsing-patient">What is a lapsing patient?</h3>
+<p>The AVMA defines lapsing patients as those who have not visited a practice in 14 to 18 months. A ranked list of them, ordered by past spend and wellness history, is one of the most actionable reports a practice can build.</p>
+</section>
+<section id="do-payment-plans-and-tiered-estimates-actually-matter" class="level3">
+<h3 class="anchored" data-anchor-id="do-payment-plans-and-tiered-estimates-actually-matter">Do payment plans and tiered estimates actually matter?</h3>
+<p>The survey data suggests they could. Gallup found most owners who declined care because of cost said they were not offered a lower-cost alternative, and fewer than one in four said they had been offered a payment plan. The data does not prove offering them will raise acceptance in any given clinic, which is why tracking the effect matters.</p>
+</section>
+<section id="does-hipaa-apply-to-veterinary-practices" class="level3">
+<h3 class="anchored" data-anchor-id="does-hipaa-apply-to-veterinary-practices">Does HIPAA apply to veterinary practices?</h3>
+<p>HIPAA applies to human health care, so veterinary records generally fall outside it. State privacy laws and client data obligations still apply, so confirm requirements with legal counsel.</p>
+</section>
+</section>
+<section id="sources" class="level2">
+<h2 class="anchored" data-anchor-id="sources">Sources</h2>
+<ul>
+<li>Campagnolo, E. R., “Vet bills are outpacing inflation. Here’s what that’s doing to client decisions,” dvm360, November 5, 2026, drawing on BLS CPI data (1997 to 2025), Vetsource data, BEA personal consumption expenditures, and PetSmart Charities and Gallup surveys</li>
+<li>Vetsource, “Vetsource outlines path to stronger client relationships and practice success” (January 2026), summarizing “Turning Trends into Opportunities: Insights to Meet Client Expectations and Build Loyalty in 2026”</li>
+<li>Catalyst Council, “Puppocalypse, Kitten Craze, and the Expectations Reset” (June 2026), citing IDEXX Practice Intelligence data</li>
+<li>American Veterinary Medical Association, “Less foot traffic at veterinary practices spells declining revenue”</li>
+<li>American Veterinary Medical Association, “Facing economic uncertainty, clients delay veterinary visits”</li>
+<li>Hrynowski, Z. and Lall, J., “52% of U.S. pet owners skipped or declined veterinary care,” Gallup (April 2025)</li>
+<li>Kemp, A., “Veterinarians say cost is the main driver of declined care,” Gallup (January 2026)</li>
+<li>Dolan, E. D. and Slater, M. R., “Veterinarians’ self-reported behaviors and attitudes toward spectrum of care practices,” Animals 14(10), 2024</li>
+<li>Bond Vet, press release via Business Wire (January 2026)</li>
+</ul>
+</section>
+
+</main>
+<!-- /main column -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
