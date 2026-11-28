@@ -54,7 +54,8 @@ ul.task-list li input[type="checkbox"] {
 
 
 
-<p>In April 2025, Microsoft raised Power BI Pro from $10 to $14 per user per month, a 40% increase, and Premium Per User from $20 to $24, a 20% increase. That is according to a 2026 pricing breakdown from Toucan, and Microsoft’s own US pricing page now lists $14 and $24. For a 50-person team, the Pro change alone moves the annual bill from $6,000 to $8,400. The headline price is small. What changes the bill is who needs a licence, and when you outgrow per-user pricing.</p>
+<p>In April 2025, Microsoft raised Power BI Pro from $10 to $14 per user per month, a 40% increase, and Premium Per User from $20 to $24, a 20% increase. That is according to a 2026 pricing analysis from Toucan, and Microsoft’s own US page now lists $14 and $24. For a 50-person team on Pro, the change alone moves the annual bill from $6,000 to $8,400, or $2,400 more for the same software.</p>
+<p>The headline price is small, which is why it misleads. What actually decides your Power BI bill is who needs a licence, when you outgrow per-user pricing, and what has to be true of your data and skills before the licences are worth buying. This guide explains each tier, shows the cost at 10, 50, 100 and 200 users, gives you a formula for the point where capacity pricing beats per-user pricing, and covers the costs that never appear on Microsoft’s pricing page. All prices are US list prices unless stated, and each calculation shows its working so you can substitute your own numbers.</p>
 <section id="the-tiers-in-plain-terms" class="level2">
 <h2 class="anchored" data-anchor-id="the-tiers-in-plain-terms">The tiers in plain terms</h2>
 <table class="caption-top table">
@@ -72,7 +73,7 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>Power BI Desktop / free account</td>
+<td>Power BI Desktop and free account</td>
 <td>Free</td>
 <td>Building reports on your own machine. You cannot share them.</td>
 </tr>
@@ -84,12 +85,12 @@ ul.task-list li input[type="checkbox"] {
 <tr class="odd">
 <td>Premium Per User (PPU)</td>
 <td>$24 per user per month, billed yearly</td>
-<td>Premium features per person, such as larger models and advanced AI.</td>
+<td>Premium features for individuals, such as larger models and advanced AI.</td>
 </tr>
 <tr class="even">
-<td>Fabric / Premium capacity</td>
-<td>Priced by capacity through Microsoft’s calculator</td>
-<td>Whole-organisation deployments, with viewing without per-user licences at F64 and above.</td>
+<td>Fabric capacity (F-SKUs)</td>
+<td>Priced by capacity through Azure</td>
+<td>Whole-organisation deployments. From F64 up, viewers need only a free licence.</td>
 </tr>
 <tr class="odd">
 <td>Power BI Embedded</td>
@@ -98,14 +99,15 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
-<p>Microsoft’s page states that you need to upgrade to Pro or Premium to share reports, and that a Pro licence is required to publish content to Fabric on Premium and Fabric capacity plans. Microsoft says report consumption without paid per-user licences applies to Fabric SKUs F64 and above and Premium capacity P1 and above.</p>
+<p>Microsoft’s page states that you need to upgrade to Pro or Premium to share reports, and that a Pro licence is required to publish content to Fabric on capacity plans. Microsoft’s Fabric pricing page repeats the point: Fabric users who want to publish and share dashboards need individual Power BI Pro licences.</p>
 </section>
-<section id="who-needs-a-licence" class="level2">
-<h2 class="anchored" data-anchor-id="who-needs-a-licence">Who needs a licence</h2>
-<p>This is where budgets slip. On Pro or PPU, the person who builds the report needs a paid licence, and so does every person who opens it. A free Desktop user can build, but cannot share. If you have 3 analysts and 60 managers who read reports, you are buying 63 licences, not 3.</p>
+<section id="who-needs-a-licence-the-rule-that-moves-budgets" class="level2">
+<h2 class="anchored" data-anchor-id="who-needs-a-licence-the-rule-that-moves-budgets">Who needs a licence: the rule that moves budgets</h2>
+<p>On Pro or PPU, the person who builds the report needs a paid licence, and so does every person who opens it. A free Desktop user can build but cannot share. If you have 3 analysts and 60 managers who read reports, you are buying 63 licences, not 3.</p>
+<p>Capacity changes the rule for viewers only. Microsoft’s Fabric blog says that with a Fabric F64 SKU, which it describes as a Premium P1 equivalent, or larger, report viewers can view content with only a free Fabric licence, if the content is hosted in the capacity. Authors and publishers still need Pro. Content in workspaces outside a Fabric capacity still requires Pro or PPU for authors and consumers.</p>
 </section>
-<section id="three-team-sizes" class="level2">
-<h2 class="anchored" data-anchor-id="three-team-sizes">Three team sizes</h2>
+<section id="what-teams-pay-on-per-user-plans" class="level2">
+<h2 class="anchored" data-anchor-id="what-teams-pay-on-per-user-plans">What teams pay on per-user plans</h2>
 <p>All figures are our arithmetic on Microsoft’s published US prices, billed yearly.</p>
 <table class="caption-top table">
 <thead>
@@ -130,6 +132,12 @@ ul.task-list li input[type="checkbox"] {
 <td>$14,400</td>
 </tr>
 <tr class="odd">
+<td>100</td>
+<td>$1,400</td>
+<td>$16,800</td>
+<td>$28,800</td>
+</tr>
+<tr class="even">
 <td>200</td>
 <td>$2,800</td>
 <td>$33,600</td>
@@ -137,44 +145,149 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
-<p>At some size, a capacity plan can become cheaper than per-user licensing, because viewers stop needing individual licences. Where that point falls depends on a capacity quote, which Microsoft prices through its Azure and Fabric calculator rather than a flat table, so we have not guessed a number. If your licence count runs into the hundreds, get that quote before renewing.</p>
+<p>The formula is users × price × 12. For 200 users on Pro, that is 200 × 14 × 12 = $33,600.</p>
+</section>
+<section id="when-capacity-beats-per-user-pricing" class="level2">
+<h2 class="anchored" data-anchor-id="when-capacity-beats-per-user-pricing">When capacity beats per-user pricing</h2>
+<p>Per-user pricing grows in a straight line with headcount. Capacity pricing is a fixed monthly fee, so there is a crossover. The formula is:</p>
+<p><strong>Break-even viewers = monthly capacity price ÷ monthly price per licence.</strong></p>
+<p>You need a real capacity quote to use it. Microsoft’s Azure pricing page for Fabric publishes capacity prices through its calculator, and says reservations can save about 41 percent against pay-as-you-go, with the Fabric blog citing up to 40.5 percent for one-year reservations. As an unofficial reference point, a Microsoft Fabric community forum post estimates F64 at roughly $5,000 a month and P1 at about $4,995 a month. That is a user-written estimate, not a price list, so use it only to see the shape of the calculation.</p>
+<p>Using that $5,000 figure:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Comparison</th>
+<th>Calculation</th>
+<th>Break-even</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Capacity vs Pro licences</td>
+<td>$5,000 ÷ $14</td>
+<td>about 357 users</td>
+</tr>
+<tr class="even">
+<td>Capacity vs PPU licences</td>
+<td>$5,000 ÷ $24</td>
+<td>about 208 users</td>
+</tr>
+</tbody>
+</table>
+<p>Three corrections make the true break-even higher. Authors still need Pro under capacity. A capacity bought pay-as-you-go costs more than a reserved one. And capacity brings its own administration. So for most small and mid-sized businesses, per-user Pro stays cheaper than capacity until the viewer count runs well into the hundreds. A team of 100 viewers is far from the crossover: the same forum post estimates about $1,400 a month for 100 Pro viewers.</p>
+<p>Note also that Microsoft is retiring the Power BI Premium per-capacity SKUs (P-SKUs), according to its Fabric blog, with customers migrating to Fabric capacities at renewal. If you hold a P1 now, ask your account representative about the move.</p>
 </section>
 <section id="pro-versus-premium-per-user" class="level2">
 <h2 class="anchored" data-anchor-id="pro-versus-premium-per-user">Pro versus Premium Per User</h2>
-<p>PPU costs $10 more per user per month than Pro. It suits people who need larger datasets, paginated reports or advanced AI features. Before you mix tiers in one team, check Microsoft’s licensing rules for who can view content published under each, because that decides whether PPU for a few builders is workable.</p>
+<p>PPU costs $10 more per user per month than Pro. It suits people who need larger datasets, paginated reports or advanced AI features. Before you mix tiers in one team, check Microsoft’s rules on who can view content published under each, because that decides whether PPU for a few builders is workable.</p>
 </section>
 <section id="copilot-costs-more-than-a-licence" class="level2">
 <h2 class="anchored" data-anchor-id="copilot-costs-more-than-a-licence">Copilot costs more than a licence</h2>
-<p>An independent 2026 guide (CASRAI) reports that Copilot features in Power BI need an F64 or larger Fabric capacity, or an equivalent Premium P1+ capacity. A plain Pro or PPU licence does not unlock them. If AI features are part of your reason for buying, price the capacity, not the seat, and verify the requirement with Microsoft.</p>
+<p>An independent 2026 guide (CASRAI) reports that Copilot features in Power BI require an F64 or larger Fabric capacity, or an equivalent Premium capacity. A plain Pro or PPU licence does not unlock them. If AI features are part of your reason for buying, price the capacity, not the seat, and verify the requirement with Microsoft.</p>
+<p>AI needs clean inputs too. In the Federal Reserve’s 2025 Small Business Credit Survey, 46 percent of small employer firms used AI and the most common challenge they named was accuracy (46 percent). Paying for Copilot before your metric definitions are agreed buys you a fast way to repeat inconsistent answers. See our <a href="../resources/use-your-data-without-hiring-analyst-90-day-plan">90-day data plan</a> for how to get the foundations right first.</p>
 </section>
 <section id="prices-outside-the-us" class="level2">
 <h2 class="anchored" data-anchor-id="prices-outside-the-us">Prices outside the US</h2>
-<p>Microsoft’s regional pages list Pro at CAD $19.00 and AU$21.00 per user per month, and Premium Per User at CAD $32.60 and AU$35.90, billed yearly and before tax. Regional prices change separately from the US ones, so use your own region’s page.</p>
+<p>Microsoft’s regional pages list Pro at CAD $19.00 and AU$21.00 per user per month, and Premium Per User at CAD $32.60 and AU$35.90, billed yearly and before tax. Regional prices change separately from US ones, so use your own region’s page.</p>
 </section>
-<section id="costs-the-licence-page-does-not-show" class="level2">
-<h2 class="anchored" data-anchor-id="costs-the-licence-page-does-not-show">Costs the licence page does not show</h2>
-<p><strong>Building the reports.</strong> Licences are only the cost of running dashboards. A first dashboard project is a services cost. Our guide to <a href="../resources/data-analytics-cost-usa-uk-canada-australia">analytics costs across the US, UK, Canada and Australia</a> covers what consultants charge.</p>
-<p><strong>Product changes.</strong> Toucan reports four Microsoft deprecations in February 2026 with deadlines between April and August, including legacy Excel and CSV semantic models that stop refreshing without remediation. If your reports rely on older connections, budget time for rework.</p>
-<p><strong>Embedding.</strong> If you want customers to see dashboards inside your own product, per-user pricing usually does not fit, because your customers will not hold Power BI licences. Embedded is priced separately and variably, so model it on expected usage.</p>
+<section id="the-costs-that-are-not-on-the-pricing-page" class="level2">
+<h2 class="anchored" data-anchor-id="the-costs-that-are-not-on-the-pricing-page">The costs that are not on the pricing page</h2>
+<p><strong>Building the reports.</strong> Licences only pay to run dashboards. A first dashboard project is a services cost. Our guide to <a href="../resources/data-analytics-cost-usa-uk-canada-australia">analytics costs across the US, UK, Canada and Australia</a> covers how consultants price it.</p>
+<p><strong>Maintenance and ownership.</strong> Someone has to refresh models, fix broken connections and answer questions. A rough model: hours per week × 52 × an hourly cost. As an illustration only, 4 hours a week at a loaded cost of $50 an hour is 4 × 52 × 50 = $10,400 a year, more than the $8,400 licence bill for a 50-person team on Pro. Use your own figures.</p>
+<p><strong>Training.</strong> DataCamp reports the PL-300 Power BI certification exam costs $165.</p>
+<p><strong>Product changes.</strong> Toucan reports four Microsoft deprecations in February 2026 with deadlines between April and August, including legacy Excel and CSV semantic models that stop refreshing without remediation. If your reports use older connections, budget time for rework.</p>
+<p><strong>Embedding.</strong> If you want customers to see dashboards inside your own product, per-user licences usually do not fit because your customers will not hold Power BI licences. Embedded is priced separately and variably, so model it on expected usage.</p>
+<p><strong>Data quality.</strong> Gartner research from 2020 estimates poor data quality costs organizations at least $12.9 million a year on average. That is a large-company figure, but the mechanism is universal: dashboards amplify whatever is underneath them. For a real example of silent truncation feeding a reporting system, see the 2020 England case in our <a href="../resources/power-bi-vs-tableau-2026">Power BI vs Tableau guide</a>.</p>
 </section>
-<section id="how-to-estimate-your-own-bill" class="level2">
-<h2 class="anchored" data-anchor-id="how-to-estimate-your-own-bill">How to estimate your own bill</h2>
+<section id="a-total-cost-worksheet" class="level2">
+<h2 class="anchored" data-anchor-id="a-total-cost-worksheet">A total cost worksheet</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Line</th>
+<th>Example (illustrative)</th>
+<th>Your number</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Licences (users × price × 12)</td>
+<td>50 × $14 × 12 = $8,400</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Build (one-off)</td>
+<td>Quote or internal hours × rate</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Maintenance (per year)</td>
+<td>4 h × 52 × $50 = $10,400</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Training (per person)</td>
+<td>$165 exam, plus time</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Capacity or Copilot (if needed)</td>
+<td>Quote from Microsoft</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Rework allowance</td>
+<td>Your judgement</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Total, year one</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="ways-to-keep-the-bill-down" class="level2">
+<h2 class="anchored" data-anchor-id="ways-to-keep-the-bill-down">Ways to keep the bill down</h2>
 <ol type="1">
-<li>List who builds, who reads, and who only needs a summary emailed or exported.</li>
-<li>Multiply paid seats by $14, or by $24 for any PPU users, then by 12.</li>
-<li>Get a capacity quote if your licence count runs into the hundreds or you need Copilot.</li>
-<li>Add the build and maintenance work, which is usually the larger number.</li>
-<li>Re-check Microsoft’s page at renewal. Prices rose 40% on Pro in April 2025.</li>
+<li><strong>Audit who really opens reports.</strong> Remove licences from people who never do. This is our suggestion, not a Microsoft recommendation.</li>
+<li><strong>Match licence type to role.</strong> Use Pro for most people and PPU only for those who need premium features.</li>
+<li><strong>Get a capacity quote</strong> when your licence count runs into the hundreds.</li>
+<li><strong>Re-check Microsoft’s page at renewal.</strong> Prices rose 40 percent on Pro in April 2025.</li>
+<li><strong>Fix the data layer before buying more seats.</strong> Seats do not fix definitions.</li>
 </ol>
-<p>For a comparison with Tableau, see <a href="../resources/power-bi-vs-tableau-2026">Power BI vs Tableau in 2026</a>. To have someone size the licences and build the first reports, see our <a href="../resources/business-intelligence-consulting">business intelligence consulting</a> guide or <a href="../contact">contact us</a>.</p>
+</section>
+<section id="pricing-next-to-tableau" class="level2">
+<h2 class="anchored" data-anchor-id="pricing-next-to-tableau">Pricing next to Tableau</h2>
+<p>On Tableau’s own pricing page, Cloud Standard lists Creator at $75, Explorer at $42 and Viewer at $15 per user per month, and Enterprise $115, $70 and $35. For a 50-person team with one builder, four explorers and 45 viewers, that is $11,016 and $23,640 a year against Power BI Pro’s $8,400. The full comparison is in <a href="../resources/power-bi-vs-tableau-2026">Power BI vs Tableau in 2026</a>.</p>
+</section>
+<section id="how-we-can-help" class="level2">
+<h2 class="anchored" data-anchor-id="how-we-can-help">How we can help</h2>
+<p>To size licences and build the first reports, see <a href="https://www.scapedatasolutions.com/business-intel">Scape’s business intelligence service</a> and the <a href="https://www.scapedatasolutions.com/order?service=dashboard-development&amp;service_name=Dashboard+development">dashboard development order form</a>, or our <a href="../resources/business-intelligence-consulting">business intelligence consulting guide</a>. To add forecasting or natural-language analytics after the foundations are in place, see <a href="https://ai-solutions.scapedatasolutions.com/services/ai-analytics">Scape AI</a>. <a href="../contact">Contact us</a> with your user counts.</p>
+</section>
+<section id="evidence-notes" class="level2">
+<h2 class="anchored" data-anchor-id="evidence-notes">Evidence notes</h2>
+<p><strong>Strong:</strong> Microsoft’s published list prices and licensing statements (Pro and PPU prices, sharing requirements, F64 viewer rule, P-SKU retirement).</p>
+<p><strong>Moderate:</strong> the April 2025 increase and the 2026 deprecations come from Toucan, a vendor-side analysis. The Copilot capacity requirement comes from CASRAI, not Microsoft documentation.</p>
+<p><strong>Weak:</strong> the $5,000 F64 figure comes from a community forum post and is used only to demonstrate the break-even formula.</p>
+<p><strong>Our judgement, not research:</strong> the worksheet, the savings tips, and the maintenance illustration, whose hourly figures are invented.</p>
 </section>
 <section id="faq" class="level2">
 <h2 class="anchored" data-anchor-id="faq">FAQ</h2>
 <p><strong>How much does Power BI cost per user?</strong> $14 per user per month on Pro and $24 on Premium Per User, billed yearly, on Microsoft’s US page.</p>
 <p><strong>Is Power BI free?</strong> Power BI Desktop is free for building reports. Sharing needs Pro or Premium.</p>
-<p><strong>Do viewers need a licence?</strong> On Pro and PPU, yes. Viewers can read without a paid per-user licence only on Fabric F64 and above, or Premium P1 and above.</p>
-<p><strong>Why do some sites still say $10?</strong> That was the Pro price before April 2025. Older guides and some listings have not been updated.</p>
+<p><strong>Do viewers need a licence?</strong> On Pro and PPU, yes. Viewers can read with only a free licence on Fabric F64 and above.</p>
+<p><strong>Why do some sites still say $10?</strong> That was the Pro price before April 2025.</p>
 <p><strong>Is Pro cheaper than Tableau?</strong> For a 50-person team with one builder, four explorers and 45 viewers, Pro is $8,400 a year against $11,016 for Tableau Cloud Standard, on list prices.</p>
+</section>
+<section id="related-reading" class="level2">
+<h2 class="anchored" data-anchor-id="related-reading">Related reading</h2>
+<ul>
+<li><a href="../resources/power-bi-vs-tableau-2026">Power BI vs Tableau in 2026</a></li>
+<li><a href="../resources/weekly-business-scorecard-7-numbers">The Monday scorecard: 7 numbers to check weekly</a></li>
+<li><a href="../resources/business-intelligence-consulting">Business intelligence consulting</a></li>
+</ul>
 </section>
 <section id="sources" class="level2">
 <h2 class="anchored" data-anchor-id="sources">Sources</h2>
@@ -182,9 +295,16 @@ ul.task-list li input[type="checkbox"] {
 <li><a href="https://www.microsoft.com/en-us/power-platform/products/power-bi/pricing">Microsoft: Power BI pricing (US)</a></li>
 <li><a href="https://www.microsoft.com/en-ca/power-platform/products/power-bi/pricing">Microsoft: Power BI pricing (Canada)</a></li>
 <li><a href="https://www.microsoft.com/en-au/power-platform/products/power-bi/pricing">Microsoft: Power BI pricing (Australia)</a></li>
-<li><a href="https://www.toucantoco.com/en/blog/power-bi-pricing">Toucan: Power BI pricing 2026, ISV cost breakdown</a></li>
+<li><a href="https://azure.microsoft.com/en-us/pricing/details/microsoft-fabric/?country=us">Microsoft Azure: Fabric pricing</a></li>
+<li><a href="https://www.microsoft.com/en-us/microsoft-fabric/blog/?p=1958">Microsoft Fabric blog: migrating to Fabric capacities</a></li>
+<li><a href="https://community.fabric.microsoft.com/t5/Service/Licensing/m-p/4781607">Microsoft Fabric Community: licensing discussion</a></li>
+<li><a href="https://www.toucantoco.com/en/blog/power-bi-pricing">Toucan: Power BI pricing 2026</a></li>
 <li><a href="https://www.casrai.org/guides/power-bi-pricing">CASRAI: Power BI pricing guide</a></li>
-<li><a href="https://www.techtarget.com/searchbusinessanalytics/news/252497291/Microsoft-unveils-per-user-pricing-for-Power-BI-Premium">TechTarget: Microsoft unveils per-user pricing for Power BI Premium</a></li>
+<li><a href="https://www.tableau.com/pricing/cloud">Tableau Cloud pricing</a></li>
+<li><a href="https://www.datacamp.com/blog/power-bi-vs-tableau-which-one-should-you-choose">DataCamp: Power BI vs Tableau, 2026</a></li>
+<li><a href="https://www.gartner.com/en/data-analytics/topics/data-quality">Gartner: Data quality best practices</a></li>
+<li><a href="https://www.gartner.com/en/newsroom/press-releases/2022-11-07-gartner-data-analytics-summit-2022-sydney-day-1-highlights">Gartner Data and Analytics Summit 2022 Sydney: day 1 highlights</a></li>
+<li><a href="https://www.fedsmallbusiness.org/-/media/project/clevelandfedtenant/fsbsite/reports/2026/2026-report-on-employer-firms/2026-report-on-employer-firms.pdf">Federal Reserve Banks: 2026 Report on Employer Firms</a></li>
 </ul>
 </section>
 

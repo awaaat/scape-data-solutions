@@ -54,7 +54,8 @@ ul.task-list li input[type="checkbox"] {
 
 
 
-<p>There is no “data analyst” category in the US Bureau of Labor Statistics’ Occupational Outlook Handbook. That surprises many people comparing the two jobs, and it matters when you read salary articles, because the figures you see for data analysts usually come from job boards, not from the federal data. What BLS does track are neighbouring occupations: data scientists, who earned a median of $120,230 in May 2025, and operations research analysts, who earned $88,940. This guide uses those official numbers to explain the difference, and what it means if you are hiring.</p>
+<p>The US Bureau of Labor Statistics does not have a “data analyst” category. That surprises many people comparing the two jobs, and it changes how you should read any salary article, because the figures you usually see for data analysts come from job boards, not from federal data. What BLS does track is the neighbouring occupations. Data scientists earned a median of $120,230 in May 2025, up from $112,590 a year earlier, and BLS projects 35 percent growth from 2025 to 2035. Operations research analysts earned $88,940 and are projected to grow 12 percent.</p>
+<p>If you are hiring, that gap is a warning as much as a number: the role you need might cost a third more than the one you actually need. If you are choosing a career, it is a map of two different ladders. This guide uses official data to explain the difference, shows the arithmetic of what a full-time hire costs, gives three realistic hiring scenarios, and finishes with a decision table, interview questions and a skills ladder.</p>
 <section id="what-the-official-data-says" class="level2">
 <h2 class="anchored" data-anchor-id="what-the-official-data-says">What the official data says</h2>
 <table class="caption-top table">
@@ -88,44 +89,231 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
-<p>For comparison, BLS puts the median for all occupations at $50,980, for mathematical science occupations at $107,570, and for computer systems analysts at $105,850. The data scientist median is about 35% above the operations research analyst median, by our arithmetic ($120,230 divided by $88,940).</p>
-<p>One caution. These are two BLS occupations, not job titles. A person called a “data analyst” might be classified as one of these, as a market research analyst, a financial analyst, or something else. Use the numbers as a range, not as a quote for a specific role.</p>
+<p>For data scientists, BLS’s 2024 to 2034 edition also reports a May 2024 median of $112,590, 82,500 jobs added over the decade and about 23,400 openings a year.</p>
+<p>For context, BLS puts the median for all occupations at $50,980, for mathematical science occupations at $107,570, and for computer systems analysts at $105,850.</p>
+<p><strong>Three calculations on those numbers</strong> (our arithmetic):</p>
+<ul>
+<li>Data scientist pay rose from $112,590 to $120,230 in a year, an increase of about 6.8 percent.</li>
+<li>The data scientist median is about 35 percent above the operations research analyst median ($120,230 ÷ $88,940 = 1.35).</li>
+<li>Projected annual openings of about 23,400 against 245,900 jobs equal roughly 9.5 percent of the 2024 workforce each year. That is a lot of churn and a lot of competition for experienced people.</li>
+</ul>
+<p>BLS projections for data scientists have been in the mid-30s across editions: 36 percent for 2023 to 2033, 34 percent for 2024 to 2034, 35 percent for 2025 to 2035. The consistency is more informative than any single number.</p>
+<p><strong>Two cautions.</strong> These are BLS occupations, not job titles. A person called a “data analyst” might be classified as one of these, as a market research analyst, a financial analyst, or something else. And the figures are medians for the whole country, so pay in your city and sector can differ widely.</p>
 </section>
 <section id="what-each-one-does" class="level2">
 <h2 class="anchored" data-anchor-id="what-each-one-does">What each one does</h2>
-<p>BLS describes data scientists as people who solve problems in data collection and cleaning and develop statistical models and algorithms. They typically need at least a bachelor’s degree in mathematics, statistics, computer science or a related field, and some employers prefer a master’s or doctorate.</p>
-<p>BLS describes operations research analysts as advisers to managers and decision makers on the right course of action. They help decide how to allocate resources, build production schedules, manage supply chains and set prices. They typically need a bachelor’s degree, and some jobs need a master’s.</p>
-<p>In everyday business use, the split looks like this. An analyst answers “what happened and why” with SQL, spreadsheets and BI dashboards. A data scientist answers “what will happen” or “what should we do” with statistical or machine learning models. The overlap is large, and in smaller companies one person does both.</p>
+<p>BLS describes data scientists as people who use analytical tools and techniques to extract meaningful insights from data. They often present findings with data visualization, and some focus on improving business strategy for activities such as marketing, sales and user engagement. They typically need at least a bachelor’s degree in mathematics, statistics, computer science or a related field, and some employers prefer a master’s or doctorate.</p>
+<p>BLS describes operations research analysts as advisers to managers and decision makers on the right course of action. They help decide how to allocate resources, build production schedules, manage supply chains and set prices. They typically need a bachelor’s degree.</p>
+<p>In everyday business use, the split looks like this:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Typical owner</th>
+<th>Typical tools</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>What happened, and why?</td>
+<td>Analyst</td>
+<td>SQL, spreadsheets, BI dashboards</td>
+</tr>
+<tr class="even">
+<td>What will happen next?</td>
+<td>Data scientist</td>
+<td>Statistics, Python or R, machine learning</td>
+</tr>
+<tr class="odd">
+<td>What should we do about it?</td>
+<td>Both, with a manager</td>
+<td>Experiments, optimisation, judgement</td>
+</tr>
+<tr class="even">
+<td>Is the number even right?</td>
+<td>Analyst, with the system owner</td>
+<td>Reconciliation, data checks</td>
+</tr>
+</tbody>
+</table>
+<p>The overlap is large, and in smaller companies one person does both. The fourth row is the one that gets forgotten. A prediction built on numbers nobody has reconciled is worse than no prediction. See our <a href="../resources/use-your-data-without-hiring-analyst-90-day-plan">90-day data plan</a> for the reconciliation steps and templates.</p>
 </section>
-<section id="the-growth-gap" class="level2">
-<h2 class="anchored" data-anchor-id="the-growth-gap">The growth gap</h2>
-<p>BLS projects data scientist employment to grow 35% from 2025 to 2035, much faster than the average for all occupations. For operations research analysts it projects 12% growth, still described as much faster than average, on a base of 113,100 jobs. Total employment across all occupations is projected at 3%. Both fields are growing. The data scientist field is growing nearly three times as fast.</p>
+<section id="what-a-full-time-hire-really-costs" class="level2">
+<h2 class="anchored" data-anchor-id="what-a-full-time-hire-really-costs">What a full-time hire really costs</h2>
+<p>The median wage is before benefits, equipment, software and recruiting. Here is a transparent way to estimate the real figure, with an assumption you should replace.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Step</th>
+<th>Example (illustrative)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Median data scientist wage, May 2025</td>
+<td>$120,230</td>
+</tr>
+<tr class="even">
+<td>Add an assumed 30% for benefits and employer costs</td>
+<td>$120,230 × 1.30 = $156,299</td>
+</tr>
+<tr class="odd">
+<td>Productive hours per year (assumed 1,800)</td>
+<td>1,800</td>
+</tr>
+<tr class="even">
+<td>Cost per productive hour</td>
+<td>$156,299 ÷ 1,800 = about $86.83</td>
+</tr>
+</tbody>
+</table>
+<p>The 30 percent uplift and the 1,800 hours are our assumptions, not BLS figures. Change them to match your country and benefits. The calculation matters more than the example: a salary is a fixed cost you carry between projects, an hourly or project fee is not. If your analytics need is three days a week, a full-time hire is paying for two days of idle capacity. If it is a steady stream of work, the hire usually wins.</p>
+<p>For ranges of what outside help costs, see <a href="../resources/data-analytics-cost-usa-uk-canada-australia">analytics costs across the US, UK, Canada and Australia</a> and the <a href="../resources/best-data-analytics-companies-usa">US data analytics companies landscape</a>.</p>
+</section>
+<section id="three-hiring-scenarios" class="level2">
+<h2 class="anchored" data-anchor-id="three-hiring-scenarios">Three hiring scenarios</h2>
+<p>These are illustrative composites, not real clients.</p>
+<p><strong>Scenario A: a 12-person clinic.</strong> The owner wants weekly numbers on bookings, no-shows and cash. The need is reporting and clean data. This is analyst work, and probably a few days a month, not a full-time role. A part-time analyst or an outside team fits, and the clinic’s own guides on <a href="../resources/dental-kpi-dashboard-metrics-every-practice-should-track">dental KPIs</a>, <a href="../resources/how-to-reduce-patient-no-shows-in-dental-clinics">no-shows</a> and <a href="../resources/medical-practice-analytics-guide">medical practice analytics</a> show what to measure.</p>
+<p><strong>Scenario B: an online shop with three years of order data.</strong> The owner wants to predict which customers will stop buying. There is enough history, and the question is predictive. This is data scientist territory, but only after the order data has been reconciled. A project-based modeller can do this without a permanent hire. Read our <a href="../resources/customer-retention-math-small-business">customer retention math guide</a> first, because measuring churn is usually the step before predicting it.</p>
+<p><strong>Scenario C: an agency that wants a one-off dashboard.</strong> This is a project, not a role. Choose a tool using <a href="../resources/power-bi-vs-tableau-2026">Power BI vs Tableau</a> and <a href="../resources/power-bi-pricing-2026-real-cost">Power BI pricing</a>, then buy the build as a service.</p>
 </section>
 <section id="which-should-you-hire" class="level2">
 <h2 class="anchored" data-anchor-id="which-should-you-hire">Which should you hire</h2>
 <p>This part is our judgement, not BLS data.</p>
-<p><strong>Hire an analyst first</strong> if your main need is reporting: weekly sales numbers, a cleaned customer table, a dashboard the team trusts. This work needs good data access, SQL and a BI tool. A model built on messy data will not fix that.</p>
-<p><strong>Hire a data scientist</strong> when you have a specific prediction problem and enough clean historical data to train on, such as churn, demand, pricing or risk. If you do not have that data yet, you will pay a data scientist’s salary to clean tables.</p>
-<p><strong>Neither full-time</strong> if the need is a project: a first dashboard, a pipeline, a one-off model. The median data scientist wage of $120,230 is before benefits, equipment and recruiting. A project-based consultant avoids carrying that cost between projects. Our guide to <a href="../resources/data-analytics-cost-usa-uk-canada-australia">analytics costs across the US, UK, Canada and Australia</a> shows what outside work typically costs, and the <a href="../resources/best-data-analytics-companies-usa">US data analytics companies guide</a> lists firms to compare.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Your situation</th>
+<th>Likely best move</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>You need reports and dashboards you can trust</td>
+<td>Analyst, part-time or outsourced</td>
+</tr>
+<tr class="even">
+<td>You have a specific prediction problem and 2+ years of clean history</td>
+<td>Data scientist or a modelling project</td>
+</tr>
+<tr class="odd">
+<td>Your need is a project of a few weeks</td>
+<td>Consultant</td>
+</tr>
+<tr class="even">
+<td>Reports take half a day to assemble every week</td>
+<td>Analyst, or automate the pipeline</td>
+</tr>
+<tr class="odd">
+<td>You want to “use AI” but have no definitions agreed</td>
+<td>Neither yet. Fix the foundations first.</td>
+</tr>
+</tbody>
+</table>
+<p>On that last row: in the Federal Reserve’s 2025 Small Business Credit Survey, 46 percent of small employer firms used AI, only 7 percent of users had fully integrated it, and the top challenge was accuracy (46 percent). Someone has to check the output. That is a skill, and it is closer to analyst discipline than to modelling. If you do want AI use cases scoped, <a href="https://ai-solutions.scapedatasolutions.com/services/ai-strategy">Scape AI’s strategy service</a> and <a href="https://ai-solutions.scapedatasolutions.com/services/ai-analytics">analytics service</a> cover scoring use cases by value and effort and building predictive models.</p>
+</section>
+<section id="interview-questions-that-separate-the-two" class="level2">
+<h2 class="anchored" data-anchor-id="interview-questions-that-separate-the-two">Interview questions that separate the two</h2>
+<p><strong>For an analyst:</strong> 1. “Our two systems show different revenue for last month. Walk me through how you would find out why.” 2. “What would you put on a one-page weekly report for a clinic owner, and what would you leave off?” 3. “Tell me about a time a number you reported turned out to be wrong.”</p>
+<p><strong>For a data scientist:</strong> 1. “How would you decide whether we have enough data to predict customer churn?” 2. “How would you explain to a manager that a model is 80% accurate and still not useful?” 3. “How would you check that a model is still working three months after launch?”</p>
+<p>The answers to look for are about checking, not tools.</p>
 </section>
 <section id="if-you-are-choosing-a-career" class="level2">
 <h2 class="anchored" data-anchor-id="if-you-are-choosing-a-career">If you are choosing a career</h2>
-<p>The numbers above favour the data scientist path on pay and growth, but they also reflect higher entry requirements, and some employers prefer advanced degrees. Analyst roles are an accessible way in. SQL, a BI tool such as <a href="../resources/power-bi-vs-tableau-2026">Power BI or Tableau</a>, and the ability to explain a number to a manager are the core skills. Many people move from analyst to data scientist after building a statistics and modelling base.</p>
+<p>The numbers favour the data scientist path on pay and growth, but they also reflect higher entry requirements, and some employers prefer advanced degrees. Analyst roles are an accessible way in. SQL, a BI tool such as Power BI or Tableau, and the ability to explain a number to a manager are the core skills. Many people move from analyst to data scientist after building a statistics and modelling base.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Stage</th>
+<th>Core skills</th>
+<th>Good next step</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Entry analyst</td>
+<td>Spreadsheets, SQL, one BI tool, clear writing</td>
+<td>Build a reconciled dashboard for a real dataset</td>
+</tr>
+<tr class="even">
+<td>Senior analyst</td>
+<td>Data modelling, metric definitions, stakeholder work</td>
+<td>Learn statistics properly</td>
+</tr>
+<tr class="odd">
+<td>Junior data scientist</td>
+<td>Statistics, Python or R, experiment design</td>
+<td>Deliver one end-to-end prediction project</td>
+</tr>
+<tr class="even">
+<td>Senior data scientist</td>
+<td>Model monitoring, causal thinking, communication</td>
+<td>Mentor and own a domain</td>
+</tr>
+</tbody>
+</table>
+<p>If you are a graduate student whose dissertation involves quantitative analysis, Scape also runs <a href="https://thesis.scapedatasolutions.com/">ThesisDataAnalysis.com</a>, which describes Chapter 4 data analysis help covering SPSS statistical testing, APA tables, assumption checks and results interpretation. See its <a href="https://thesis.scapedatasolutions.com/services">services</a> and <a href="https://thesis.scapedatasolutions.com/data-analysis-services">thesis support</a> pages.</p>
+</section>
+<section id="common-mistakes" class="level2">
+<h2 class="anchored" data-anchor-id="common-mistakes">Common mistakes</h2>
+<p><strong>Hiring a data scientist to do reporting.</strong> You pay a premium for work an analyst does well.</p>
+<p><strong>Hiring an analyst and expecting forecasts.</strong> Prediction needs different training.</p>
+<p><strong>Comparing job-board salaries with BLS medians.</strong> They measure different things.</p>
+<p><strong>Hiring before definitions exist.</strong> Whoever you hire will spend months arguing about what “customer” means.</p>
+<p><strong>Ignoring the outsourcing option.</strong> A project may not need a permanent role.</p>
+</section>
+<section id="how-we-can-help" class="level2">
+<h2 class="anchored" data-anchor-id="how-we-can-help">How we can help</h2>
+<p><a href="https://www.scapedatasolutions.com/business-intel">Scape’s business intelligence service</a> covers the analyst side: dashboards, pipelines and reporting. For help deciding, <a href="../contact">contact us</a> and we will give you an honest view of whether you need a hire, a project or neither.</p>
+</section>
+<section id="evidence-notes" class="level2">
+<h2 class="anchored" data-anchor-id="evidence-notes">Evidence notes</h2>
+<p><strong>Strong:</strong> the BLS wages, employment and projections, which are official statistics. The May 2024 wage, 2024 job count and openings come from the 2024 to 2034 edition of the Occupational Outlook Handbook, and the May 2025 wage and 2025 to 2035 projection from the current one.</p>
+<p><strong>Moderate:</strong> the operations research analyst comparison is a proxy. BLS has no data analyst category, and I did not retrieve that occupation’s earlier wage or openings figure, and the job counts are for different years (2024 and 2025).</p>
+<p><strong>Our judgement, not research:</strong> the cost-per-hour example (its 30 percent uplift and 1,800 hours are assumptions), the three scenarios, the decision table, the interview questions and the skills ladder.</p>
 </section>
 <section id="faq" class="level2">
 <h2 class="anchored" data-anchor-id="faq">FAQ</h2>
-<p><strong>Is a data scientist paid more than a data analyst?</strong> In BLS data, data scientists earn more than operations research analysts ($120,230 against $88,940). BLS has no separate data analyst category, so compare job-board salaries for the exact title in your area.</p>
-<p><strong>Do I need a master’s degree?</strong> BLS lists a bachelor’s degree as the typical entry requirement for data scientists, though some employers require or prefer a master’s or doctorate.</p>
-<p><strong>Is data science still growing?</strong> BLS projects 35% growth from 2025 to 2035.</p>
+<p><strong>Is a data scientist paid more than a data analyst?</strong> In BLS data, data scientists earn more than operations research analysts ($120,230 against $88,940). BLS has no separate data analyst category, so compare job-board figures for your exact title and area.</p>
+<p><strong>Do I need a master’s degree?</strong> BLS lists a bachelor’s degree as the typical entry requirement for data scientists, though some employers prefer a master’s or doctorate.</p>
+<p><strong>Is data science still growing?</strong> BLS projects 35 percent growth from 2025 to 2035.</p>
 <p><strong>Can one person do both jobs?</strong> In small companies, often. The risk is that reporting work crowds out modelling.</p>
-<p><strong>Should a small business hire either?</strong> Not always. If your needs are project-based, an outside team may cost less than a full-time salary. <a href="../contact">Contact us</a> and we will tell you honestly which route fits.</p>
+<p><strong>Should a small business hire either?</strong> Not always. If your needs are project-based, an outside team may cost less than a full-time salary.</p>
+</section>
+<section id="related-reading" class="level2">
+<h2 class="anchored" data-anchor-id="related-reading">Related reading</h2>
+<ul>
+<li><a href="../resources/use-your-data-without-hiring-analyst-90-day-plan">How to use your data without hiring an analyst</a></li>
+<li><a href="../resources/weekly-business-scorecard-7-numbers">The Monday scorecard: 7 numbers to check weekly</a></li>
+<li><a href="../resources/power-bi-vs-tableau-2026">Power BI vs Tableau in 2026</a></li>
+</ul>
 </section>
 <section id="sources" class="level2">
 <h2 class="anchored" data-anchor-id="sources">Sources</h2>
 <ul>
-<li><a href="https://www.bls.gov/ooh/math/data-scientists.htm">BLS: Data Scientists</a></li>
+<li><a href="https://www.bls.gov/ooh/math/data-scientists.htm">BLS: Data Scientists (Occupational Outlook Handbook)</a></li>
+<li><a href="https://www.bls.gov/ooh/math/data-scientists.htm?pg=3">BLS: Data Scientists, 2024 to 2034 projections edition</a></li>
 <li><a href="https://www.bls.gov/ooh/math/operations-research-analysts.htm">BLS: Operations Research Analysts</a></li>
 <li><a href="https://www.bls.gov/OOH/computer-and-information-technology/computer-systems-analysts.htm">BLS: Computer Systems Analysts</a></li>
+<li><a href="https://www.fedsmallbusiness.org/-/media/project/clevelandfedtenant/fsbsite/reports/2026/2026-report-on-employer-firms/2026-report-on-employer-firms.pdf">Federal Reserve Banks: 2026 Report on Employer Firms (AI findings)</a></li>
 </ul>
 </section>
 

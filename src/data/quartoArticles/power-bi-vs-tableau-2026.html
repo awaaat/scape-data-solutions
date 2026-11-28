@@ -54,12 +54,17 @@ ul.task-list li input[type="checkbox"] {
 
 
 
-<p>Take a 50-person team where one person builds dashboards, four explore and edit them, and 45 only view them. At list prices, Power BI Pro licenses that team for $8,400 a year. Tableau Cloud Standard comes to $11,016, and Tableau Cloud Enterprise to $23,640. That gap is where most Power BI vs Tableau debates start. It is rarely where they should end.</p>
-<p>This guide compares the two on what usually decides the purchase: licence cost for your real mix of users, the platform you already run, how each handles governance and AI, and the kind of analysis your team does day to day. Prices are US list prices from the vendors’ own pages as of November 2026.</p>
+<p>Take a 50-person team where one person builds dashboards, four explore and edit them, and 45 only view them. At list prices, Power BI Pro licenses that team for $8,400 a year. Tableau Cloud Standard costs $11,016 and Tableau Cloud Enterprise $23,640. Scale the same pattern to 100 people with 10 builders, 20 explorers and 70 viewers, and the figures become $16,800, $31,680 and $60,000.</p>
+<p>Price is where most Power BI vs Tableau debates start. It is rarely where they should end, because the tool you pick matters less than three things around it: how many of your people only need to look at reports, what your data looks like before it reaches the tool, and whether you can keep the numbers trustworthy once AI features start answering questions on top of them.</p>
+<p>This guide compares the two on cost for your actual mix of users, platform fit, governance, AI, and the decision process we would use. It also includes one real failure, a 2020 public-health reporting error in England, that shows why the data layer deserves more attention than the logo on the dashboard. Prices are US list prices from the vendors’ own pages as of November 2026.</p>
+<section id="where-the-market-stands" class="level2">
+<h2 class="anchored" data-anchor-id="where-the-market-stands">Where the market stands</h2>
+<p>Gartner’s 2026 Magic Quadrant for Analytics and Business Intelligence Platforms was published on 29 June 2026. Its abstract describes a market moving toward agentic AI, governed semantics and AI-augmented decision support, with vendors differentiated by execution, ecosystem alignment and their ability to scale secure self-service and interoperable analytics. Both Microsoft and Salesforce (Tableau) are among the 20 vendors covered. Tableau says it was named a Leader for the 14th consecutive year. That is the vendor’s own statement, and Gartner’s report itself says it does not advise buyers to choose only the highest-rated vendors.</p>
+<p>For user sentiment, a 2026 DataCamp comparison cites Gartner data placing Power BI first and Tableau second by popularity. On Capterra both products carry a 4.6 rating, from 1,878 Power BI reviews and 2,351 Tableau reviews. The takeaway is simple: neither is a risky choice. The decision is about fit and total cost.</p>
+</section>
 <section id="the-short-answer" class="level2">
 <h2 class="anchored" data-anchor-id="the-short-answer">The short answer</h2>
-<p>DataCamp’s 2026 comparison reduces the choice to this: pick Power BI for scalable, governed reporting inside a Microsoft environment, and Tableau for exploratory, analyst-driven work that needs more visual flexibility. Gartner data cited there puts Power BI first and Tableau second by popularity. On Capterra both products carry a 4.6 rating, from 1,878 Power BI reviews and 2,351 Tableau reviews.</p>
-<p>So neither is a bad choice. The question is which one fits your users, your stack and your budget.</p>
+<p>DataCamp’s summary is a fair starting point. Power BI suits scalable, governed reporting inside a Microsoft environment. Tableau suits exploratory, analyst-driven work that needs more visual flexibility. In our view, that framing is incomplete, because the biggest cost driver for most small and mid-sized businesses is how many viewers they have, not which tool draws the nicer chart.</p>
 </section>
 <section id="what-each-seat-costs" class="level2">
 <h2 class="anchored" data-anchor-id="what-each-seat-costs">What each seat costs</h2>
@@ -99,95 +104,216 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
-<p>All figures are per user per month, billed annually. Power BI Pro is the licence that lets a person publish and share reports. Without a paid per-user licence, viewers cannot open shared content unless the organisation buys a capacity plan (Microsoft’s pricing page says report consumption without per-user licences applies to Fabric F64 and above, and Premium P1 and above). Every Tableau deployment needs at least one Creator licence.</p>
+<p>All figures are per user per month, billed annually, from the vendors’ pricing pages.</p>
+<p><strong>How Tableau licensing works.</strong> Every deployment needs at least one Creator licence. Tableau’s pricing page says Standard includes Tableau Cloud with up to three sites, Tableau Pulse and Tableau Data Apps, and gives Creators Tableau Desktop and Tableau Prep Builder. Enterprise adds Data Management, Advanced Management, eLearning and up to ten sites.</p>
+<p><strong>How Power BI licensing works.</strong> Microsoft’s page states that you need Pro or Premium to share reports. Report viewers can read content without a paid per-user licence only on Fabric capacity F64 or larger (the equivalent of the retired Premium P1), where, per Microsoft’s Fabric blog, a free Fabric licence is enough to view. Authors and publishers still need Pro. Microsoft has also said it is retiring the Premium per-capacity P-SKUs in favour of Fabric capacities, with existing customers migrating at renewal.</p>
 </section>
-<section id="what-a-50-person-team-actually-pays" class="level2">
-<h2 class="anchored" data-anchor-id="what-a-50-person-team-actually-pays">What a 50-person team actually pays</h2>
-<p>Assume 1 builder, 4 explorers and 45 viewers.</p>
+<section id="what-teams-actually-pay" class="level2">
+<h2 class="anchored" data-anchor-id="what-teams-actually-pay">What teams actually pay</h2>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
 </colgroup>
 <thead>
 <tr class="header">
-<th>Plan</th>
-<th>Monthly</th>
-<th>Yearly</th>
+<th>Team</th>
+<th>Power BI Pro</th>
+<th>Tableau Standard</th>
+<th>Tableau Enterprise</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Power BI Pro, all 50 users</td>
-<td>$700</td>
-<td>$8,400</td>
+<td>5 users (1 builder, 4 viewers)</td>
+<td>$840</td>
+<td>$1,620</td>
+<td>$3,060</td>
 </tr>
 <tr class="even">
-<td>Tableau Cloud Standard (75 + 4 × 42 + 45 × 15)</td>
-<td>$918</td>
+<td>50 users (1 builder, 4 explorers, 45 viewers)</td>
+<td>$8,400</td>
 <td>$11,016</td>
+<td>$23,640</td>
 </tr>
 <tr class="odd">
-<td>Tableau Cloud Enterprise (115 + 4 × 70 + 45 × 35)</td>
-<td>$1,970</td>
-<td>$23,640</td>
+<td>100 users (10 builders, 20 explorers, 70 viewers)</td>
+<td>$16,800</td>
+<td>$31,680</td>
+<td>$60,000</td>
 </tr>
 </tbody>
 </table>
-<p>This is our own arithmetic on the published list prices. It will not match your quote exactly, because both vendors also sell capacity-based options that remove per-viewer licences (Tableau for Cloud and Server, Microsoft through Fabric and Premium capacity), and those are priced through sales. If most of your users only look at dashboards, ask for a capacity quote before you compare per-seat numbers. Our <a href="../resources/power-bi-pricing-2026-real-cost">Power BI pricing breakdown</a> works through the Microsoft side in more detail.</p>
+<p>Here is how we calculated them. For the 50-person team on Tableau Standard: 75 + (4 × 42) + (45 × 15) = $918 a month, or $11,016 a year. On Enterprise: 115 + (4 × 70) + (45 × 35) = $1,970 a month, or $23,640 a year. For the 100-person team on Standard: (10 × 75) + (20 × 42) + (70 × 15) = $2,640 a month, or $31,680 a year, and on Enterprise (10 × 115) + (20 × 70) + (70 × 35) = $5,000 a month, or $60,000 a year. For the five-user team, Standard is 75 + (4 × 15) = $135 a month, or $1,620 a year, and Enterprise is 115 + (4 × 35) = $255 a month, or $3,060 a year. Power BI Pro is 5 × $14 × 12 = $840.</p>
+<p>Three things change these numbers in practice.</p>
+<p><strong>Capacity pricing removes per-viewer cost.</strong> Tableau says capacity-based pricing is available for Cloud Standard, Enterprise and Cloud+: you count your Creators and Explorers, and broad Viewer access no longer needs individual licences. Microsoft offers the same idea through Fabric F64 and above. Both are priced through sales or Microsoft’s calculator, so list-price comparisons stop being accurate once you have hundreds of viewers. Our <a href="../resources/power-bi-pricing-2026-real-cost">Power BI pricing guide</a> works through where Microsoft’s capacity route pays off.</p>
+<p><strong>Power BI’s low price assumes all viewers hold Pro.</strong> That is why the 100-user Power BI cost is simply 100 × $14 × 12. Under capacity, authors still pay Pro and viewers do not.</p>
+<p><strong>For pure readers, the two are close at Standard level.</strong> A Tableau Viewer at $15 costs about the same as a Power BI Pro licence at $14. The gap in the table comes from builders and explorers: Tableau charges $75 to $115 for a Creator where Power BI charges $14. The more builders and explorers you have, the wider the difference grows.</p>
 </section>
 <section id="platform-and-ecosystem" class="level2">
 <h2 class="anchored" data-anchor-id="platform-and-ecosystem">Platform and ecosystem</h2>
-<p><strong>Operating system.</strong> DataCamp notes that Power BI’s authoring tool, Power BI Desktop, only runs on Windows. If your analysts work on Macs, that points to Tableau, which runs on both.</p>
-<p><strong>Microsoft stack.</strong> Power BI sits naturally beside Microsoft 365, Teams and Excel, and it includes Power Query for cleaning and reshaping data. Tableau has narrowed this gap with Tableau Prep, which comes with the Creator licence.</p>
-<p><strong>Languages.</strong> Power BI uses DAX and M, and supports R and Python scripts. Tableau has its own calculation language and developer kits for several languages. If your team already writes DAX, switching has a real retraining cost.</p>
+<p><strong>Operating system.</strong> DataCamp notes that Power BI Desktop, the authoring tool, runs only on Windows. If your analysts use Macs, that favours Tableau. Reports can be viewed in a browser either way.</p>
+<p><strong>Microsoft stack.</strong> Power BI sits beside Microsoft 365, Teams and Excel, and Power Query handles data cleaning. Tableau closes some of that gap with Tableau Prep, included with Creator.</p>
+<p><strong>Languages.</strong> Power BI uses DAX and M, and supports R and Python scripts. Tableau has its own calculation language. If your team already writes DAX, switching has a retraining cost.</p>
+<p><strong>Authoring cost.</strong> Power BI Desktop is free to build in, and you pay when you share. Tableau Creator licences are required from the start.</p>
 </section>
 <section id="governance-and-ai" class="level2">
 <h2 class="anchored" data-anchor-id="governance-and-ai">Governance and AI</h2>
-<p>Domo’s 2026 comparison argues that Power BI’s controls sit at the model level, while Tableau’s governance leans more on teams following agreed practice and connecting to the right sources. For a company with many report authors and strict definitions of metrics such as revenue or churn, that difference matters.</p>
-<p>Both have added AI. Power BI has Copilot for natural-language questions, and Tableau has Pulse for automated insight summaries. One caution on Copilot: an independent 2026 pricing guide (CASRAI) says it requires an F64 or larger Fabric capacity, or an equivalent Premium capacity, and is not unlocked by a Pro or Premium Per User licence alone. Confirm this with Microsoft before budgeting for it.</p>
+<p>Domo’s 2026 comparison argues Power BI’s controls sit at the model level, while Tableau’s governance leans more on teams following agreed practice. For a company with many report authors and strict metric definitions, that difference matters.</p>
+<p>On AI, both vendors now sell assistants. Tableau’s Standard edition includes Tableau Pulse, and its pricing page notes that some AI features of Tableau Next consume Flex credits. Power BI has Copilot, and an independent 2026 pricing guide (CASRAI) reports that it requires an F64 or larger Fabric capacity or an equivalent Premium capacity, not just a Pro or Premium Per User licence. Confirm that with Microsoft before you budget for it.</p>
+<p>Whichever you choose, be careful about what sits underneath. In the Federal Reserve’s 2025 Small Business Credit Survey, 46 percent of small employer firms used AI, and the top challenge those firms named was accuracy (46 percent). An assistant that reads inconsistent definitions gives inconsistent answers. Gartner’s own abstract places governed semantics at the center of this market for that reason.</p>
 </section>
 <section id="performance-with-large-data" class="level2">
 <h2 class="anchored" data-anchor-id="performance-with-large-data">Performance with large data</h2>
-<p>DataCamp’s comparison says Tableau handles larger datasets better. One Power BI reviewer on Software Advice reports slower rendering with very large or complex data. Treat both as indications rather than benchmarks. Model design, extracts and refresh settings usually move performance more than the product name does.</p>
+<p>DataCamp’s comparison says Tableau handles larger datasets better. One Power BI reviewer on Software Advice reports slower rendering with very large or complex data. Treat both as indications, not benchmarks. Model design, extracts and refresh settings usually move performance more than the product name does.</p>
+</section>
+<section id="a-case-for-fixing-the-data-layer-first" class="level2">
+<h2 class="anchored" data-anchor-id="a-case-for-fixing-the-data-layer-first">A case for fixing the data layer first</h2>
+<p>In October 2020, Public Health England announced that 15,841 positive COVID-19 cases, reported between 25 September and 2 October, had not been included in daily totals. Contact tracing for those people was delayed, and an estimated 50,000 contacts were affected. Reporting at the time, including the BBC’s, attributed the loss to an old Excel file format, XLS, that holds 65,536 rows. Lab results arrived as CSV files and were loaded automatically into spreadsheet templates, and because each case used several rows, a template could hold only about 1,400 cases. Records beyond that point were left off without any visible error. The workaround was to split the data into more files.</p>
+<p>Several lessons apply to any business dashboard.</p>
+<ol type="1">
+<li><strong>The failure was upstream of the dashboard.</strong> The charts were fine. The data feeding them was silently truncated.</li>
+<li><strong>Nothing checked the total.</strong> A simple comparison of rows received against rows loaded would have caught it. In a BI deployment, that is a reconciliation check.</li>
+<li><strong>Spreadsheets were acting as a database.</strong> One Register source described Excel as “human middleware” in the sector. If a spreadsheet sits between your system and your dashboard, treat it as a risk.</li>
+</ol>
+<p>Neither Power BI nor Tableau fixes this by itself. Both can display a truncated dataset beautifully. Before comparing tools, make sure each source system has a defined export, that definitions are agreed, and that someone reconciles the totals. Our <a href="../resources/use-your-data-without-hiring-analyst-90-day-plan">90-day data plan</a> lays out how, with templates.</p>
 </section>
 <section id="when-to-choose-each" class="level2">
 <h2 class="anchored" data-anchor-id="when-to-choose-each">When to choose each</h2>
-<p>Choose Power BI when you already pay for Microsoft 365, most of your users only consume reports, your analysts use Windows, and you want one governed set of metrics.</p>
-<p>Choose Tableau when analysts do open-ended exploration, visual design matters to the output, you have Mac users, or you need flexibility across several data platforms.</p>
-<p>Consider neither yet if you have no clean source data. A dashboard tool shows whatever the data layer feeds it, and most failed dashboard projects trace back to inconsistent definitions rather than the tool.</p>
+<p><strong>Choose Power BI when</strong> you already pay for Microsoft 365, most users only consume reports, your analysts use Windows, and you want one governed set of metrics at the lowest list cost per viewer.</p>
+<p><strong>Choose Tableau when</strong> analysts do open-ended exploration, visual design matters to the output, you have Mac users, you need flexibility across several data platforms, or you will use a capacity deal that removes viewer licences.</p>
+<p><strong>Choose neither yet when</strong> you cannot say what decisions the dashboards should support. See our <a href="../resources/weekly-business-scorecard-7-numbers">weekly scorecard</a> for a seven-number starting point that works in a spreadsheet.</p>
 </section>
-<section id="how-to-decide-in-two-weeks" class="level2">
-<h2 class="anchored" data-anchor-id="how-to-decide-in-two-weeks">How to decide in two weeks</h2>
+<section id="a-scoring-grid-you-can-use" class="level2">
+<h2 class="anchored" data-anchor-id="a-scoring-grid-you-can-use">A scoring grid you can use</h2>
+<p>Our own framework, not research. Weight each row by importance to you from 1 to 5, score each tool from 1 to 5, and multiply.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Criterion</th>
+<th>Weight (1 to 5)</th>
+<th>Power BI score</th>
+<th>Tableau score</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Cost at your real user mix</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Fit with your existing tools</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Your analysts’ current skills</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Governance and metric control</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Visual and exploratory flexibility</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Mac or non-Windows needs</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>AI features you will really use</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Vendor support and local partners</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="a-two-week-pilot" class="level2">
+<h2 class="anchored" data-anchor-id="a-two-week-pilot">A two-week pilot</h2>
 <ol type="1">
 <li>Count users by role: builders, explorers, viewers.</li>
-<li>Price both on that mix, and ask each vendor for a capacity quote.</li>
-<li>Build the same real dashboard in both, using one of your own data sources.</li>
-<li>Ask the people who will maintain it which one they could support without help.</li>
-<li>Check certification and training costs. The PL-300 Power BI exam costs $165, and Tableau certifications cost $100 to $250 depending on level, according to DataCamp.</li>
+<li>Price both on that mix and ask each vendor for a capacity quote.</li>
+<li>Pick one real dashboard that a manager would actually use.</li>
+<li>Build it in both tools from the same source data.</li>
+<li>Reconcile each build against your accounting totals.</li>
+<li>Ask the people who would maintain it which they could support alone.</li>
+<li>Check training costs. DataCamp reports the PL-300 Power BI exam costs $165, and Tableau certifications cost $100 to $250 depending on level.</li>
 </ol>
-<p>If you want an outside team to run that comparison, see our <a href="../resources/business-intelligence-consulting">business intelligence consulting</a> guide, the <a href="../resources/data-analytics-cost-usa-uk-canada-australia">cost of analytics work in the US, UK, Canada and Australia</a>, or <a href="../contact">contact us</a>.</p>
+</section>
+<section id="common-mistakes" class="level2">
+<h2 class="anchored" data-anchor-id="common-mistakes">Common mistakes</h2>
+<p><strong>Buying viewer licences you do not need.</strong> Audit who really opens reports.</p>
+<p><strong>Comparing list prices without a capacity quote.</strong> At scale, the models differ.</p>
+<p><strong>Letting spreadsheets sit in the pipeline.</strong> See the 2020 case above.</p>
+<p><strong>Skipping reconciliation.</strong> If the dashboard total does not match accounting, stop.</p>
+<p><strong>Choosing on AI features alone.</strong> They depend on clean definitions.</p>
+</section>
+<section id="how-we-can-help" class="level2">
+<h2 class="anchored" data-anchor-id="how-we-can-help">How we can help</h2>
+<p>If you want an outside team to run the pilot, see <a href="https://www.scapedatasolutions.com/business-intel">Scape’s business intelligence service</a> and the <a href="https://www.scapedatasolutions.com/order?service=dashboard-development&amp;service_name=Dashboard+development">dashboard development order form</a>, plus our guides to <a href="../resources/business-intelligence-consulting">business intelligence consulting</a>, the <a href="../resources/best-data-analytics-companies-usa">US data analytics companies landscape</a> and <a href="../resources/data-analytics-cost-usa-uk-canada-australia">analytics costs across the US, UK, Canada and Australia</a>. For AI features built on top of your dashboards, <a href="https://ai-solutions.scapedatasolutions.com/services/ai-analytics">Scape AI’s analytics service</a> covers natural-language analytics and predictive models. <a href="../contact">Contact us</a> with your user counts and we will give you an honest view.</p>
+</section>
+<section id="evidence-notes" class="level2">
+<h2 class="anchored" data-anchor-id="evidence-notes">Evidence notes</h2>
+<p><strong>Strong:</strong> the vendors’ own list prices, the Gartner publication facts, and the Public Health England figures (15,841 cases, the dates) which were announced by PHE itself and widely reported.</p>
+<p><strong>Moderate:</strong> the file-format explanation of the 2020 error comes from BBC and trade-press reporting. DataCamp’s popularity ranking and the Software Advice performance comment are secondary or anecdotal. The CASRAI note on Copilot is an independent guide, not Microsoft documentation.</p>
+<p><strong>Our judgement, not research:</strong> the scoring grid, the pilot plan and the view that viewer count dominates cost.</p>
 </section>
 <section id="faq" class="level2">
 <h2 class="anchored" data-anchor-id="faq">FAQ</h2>
-<p><strong>Is Power BI cheaper than Tableau?</strong> On list prices, yes, especially for large numbers of viewers. For a 50-person team it is $8,400 a year against $11,016 for Tableau Standard. Capacity deals can change the comparison.</p>
-<p><strong>Does Power BI work on a Mac?</strong> Power BI Desktop is Windows-only. Reports can be viewed in a browser, but building them needs Windows or a virtual machine.</p>
-<p><strong>Which is easier to learn?</strong> Both are code-free for basic work. DataCamp describes both as beginner-friendly. Advanced Power BI work needs DAX, and advanced Tableau work needs its calculation language.</p>
-<p><strong>Can a company use both?</strong> Yes, and it is common after acquisitions. The cost is duplicate licences and two sets of metric definitions, so decide which one owns the official numbers.</p>
-<p><strong>Are these prices final?</strong> No.&nbsp;Microsoft raised Power BI Pro from $10 to $14 in April 2025. Check the vendor pages before you commit.</p>
+<p><strong>Is Power BI cheaper than Tableau?</strong> On list prices, yes for most mixes. A 50-person team pays $8,400 a year on Power BI Pro against $11,016 on Tableau Standard.</p>
+<p><strong>Does Power BI work on a Mac?</strong> Power BI Desktop is Windows-only. Reports can be viewed in a browser.</p>
+<p><strong>Which is easier to learn?</strong> Both are code-free for basic work. DataCamp describes both as beginner-friendly.</p>
+<p><strong>Can a company use both?</strong> Yes. The cost is duplicate licences and two sets of definitions, so decide which owns the official numbers.</p>
+<p><strong>Are these prices final?</strong> No.&nbsp;Microsoft raised Power BI Pro from $10 to $14 in April 2025, according to a Toucan analysis. Check the vendor pages before you commit.</p>
+</section>
+<section id="related-reading" class="level2">
+<h2 class="anchored" data-anchor-id="related-reading">Related reading</h2>
+<ul>
+<li><a href="../resources/power-bi-pricing-2026-real-cost">Power BI pricing in 2026</a></li>
+<li><a href="../resources/use-your-data-without-hiring-analyst-90-day-plan">How to use your data without hiring an analyst</a></li>
+<li><a href="../resources/data-analyst-vs-data-scientist">Data analyst vs data scientist</a></li>
+</ul>
 </section>
 <section id="sources" class="level2">
 <h2 class="anchored" data-anchor-id="sources">Sources</h2>
 <ul>
-<li><a href="https://www.datacamp.com/blog/power-bi-vs-tableau-which-one-should-you-choose">DataCamp: Power BI vs Tableau, 2026</a></li>
-<li><a href="https://www.datacamp.com/blog/tableau-vs-power-bi-infographic">DataCamp: Tableau vs Power BI infographic</a></li>
-<li><a href="https://www.tableau.com/pricing">Tableau pricing</a></li>
+<li><a href="https://www.tableau.com/pricing/cloud">Tableau Cloud pricing</a></li>
+<li><a href="https://www.tableau.com/pricing">Tableau pricing overview</a></li>
 <li><a href="https://www.microsoft.com/en-us/power-platform/products/power-bi/pricing">Microsoft Power BI pricing</a></li>
+<li><a href="https://www.microsoft.com/en-us/microsoft-fabric/blog/?p=1958">Microsoft Fabric blog: migrating to Fabric capacities</a></li>
+<li><a href="https://www.gartner.com/en/documents/8062933">Gartner: 2026 Magic Quadrant for Analytics and BI Platforms (abstract)</a></li>
+<li><a href="https://www.tableau.com/en-gb/asset/gartner-magic-quadrant">Tableau: 2026 Gartner Magic Quadrant page</a></li>
+<li><a href="https://www.datacamp.com/blog/power-bi-vs-tableau-which-one-should-you-choose">DataCamp: Power BI vs Tableau, 2026</a></li>
 <li><a href="https://www.capterra.com/compare/176586-208764/Power-BI-vs-Tableau">Capterra: Power BI vs Tableau</a></li>
 <li><a href="https://www.softwareadvice.com/bi/microsoft-power-bi-profile/vs/tableau/">Software Advice: Power BI vs Tableau</a></li>
 <li><a href="https://domo-webflow.domo.com/learn/article/power-bi-vs-tableau">Domo: Power BI vs Tableau side by side</a></li>
 <li><a href="https://www.casrai.org/guides/power-bi-pricing">CASRAI: Power BI pricing guide</a></li>
+<li><a href="https://www.toucantoco.com/en/blog/power-bi-pricing">Toucan: Power BI pricing 2026</a></li>
+<li><a href="https://www.theregister.com/2020/10/05/test_and_trace/">The Register: Excel and the PHE test-and-trace error</a></li>
+<li><a href="https://www.itnews.com.au/news/file-format-fail-behind-englands-covid-case-underreporting-554318">IT News: file format fail behind England’s COVID case under-reporting</a></li>
+<li><a href="https://www.fedsmallbusiness.org/-/media/project/clevelandfedtenant/fsbsite/reports/2026/2026-report-on-employer-firms/2026-report-on-employer-firms.pdf">Federal Reserve Banks: 2026 Report on Employer Firms (AI findings)</a></li>
 </ul>
 </section>
 
