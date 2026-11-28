@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>use-your-data-without-hiring-analyst-90-day-plan</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="use-your-data-without-hiring-analyst-90-day-plan_files/libs/clipboard/clipboard.min.js"></script>
+<script src="use-your-data-without-hiring-analyst-90-day-plan_files/libs/quarto-html/quarto.js" type="module"></script>
+<script src="use-your-data-without-hiring-analyst-90-day-plan_files/libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="use-your-data-without-hiring-analyst-90-day-plan_files/libs/quarto-html/popper.min.js"></script>
+<script src="use-your-data-without-hiring-analyst-90-day-plan_files/libs/quarto-html/tippy.umd.min.js"></script>
+<script src="use-your-data-without-hiring-analyst-90-day-plan_files/libs/quarto-html/anchor.min.js"></script>
+<link href="use-your-data-without-hiring-analyst-90-day-plan_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="use-your-data-without-hiring-analyst-90-day-plan_files/libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="use-your-data-without-hiring-analyst-90-day-plan_files/libs/bootstrap/bootstrap.min.js"></script>
+<link href="use-your-data-without-hiring-analyst-90-day-plan_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="use-your-data-without-hiring-analyst-90-day-plan_files/libs/bootstrap/bootstrap-72e56b457523a0690d5c1d29925df435.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+
+
+<link rel="stylesheet" href="../styles.css">
+</head>
+
+<body class="fullcontent quarto-light">
+
+<div id="quarto-content" class="page-columns page-rows-contents page-layout-article">
+
+<main class="content" id="quarto-document-content">
+
+
+
+
+<p>On September 23, 1999, NASA lost the Mars Climate Orbiter, a roughly $125 million spacecraft, after a nine-month journey. The investigation board’s root cause was not a faulty engine or a bad design. A piece of ground software called “Small Forces” produced thruster data in English units, pound-seconds, when the interface specification required metric units, newton-seconds. The navigators who used the file assumed it was metric. Small errors built up in the trajectory estimate over nine months, and the spacecraft arrived at Mars too close to the surface.</p>
+<p>The board also noted that the root cause was not caught by the processes in place on the project. The lesson is not about rockets. Two teams used the same word, “thrust,” to mean different units, and nothing checked the handover. If that can happen at NASA, it happens in a business with one bookkeeper, one booking system and one owner, where “revenue,” “customer” and “booking” each mean three things.</p>
+<p>This is a 90-day plan for getting reliable answers from your own data without hiring an analyst. It is built on one idea: agree on the definitions, check the handovers, and only then build dashboards or add AI. Each stage comes with templates you can copy.</p>
+<section id="why-a-plan-and-why-this-order" class="level2">
+<h2 class="anchored" data-anchor-id="why-a-plan-and-why-this-order">Why a plan, and why this order</h2>
+<p>Two bodies of evidence point the same way.</p>
+<p><strong>Small businesses are adopting AI faster than they are building foundations.</strong> In the Federal Reserve’s 2025 Small Business Credit Survey, 46 percent of small employer firms said they use AI. Of those using it, about half described themselves as still experimenting, 44 percent had partially integrated it, and only 7 percent had fully integrated it. Planning or analysis was a use for 51 percent of AI users, behind writing or marketing (83 percent) and individual productivity (61 percent). The top challenges AI users reported were accuracy (46 percent) and adapting tools to business needs (43 percent). The Fed survey is a weighted convenience sample of 6,525 employer firms, so treat these as strong indications.</p>
+<p><strong>Data quality is a known cost.</strong> Gartner research from 2020 estimates that poor data quality costs organizations at least $12.9 million a year on average. That figure is from large organizations, so do not apply it directly to a small firm. The reasons behind it travel better. Gartner names data stored in silos with overlaps, gaps and inconsistencies as the most challenging data quality problem, says 59 percent of organizations do not measure data quality at all, and says many analytics and AI initiatives fail because of poor data quality.</p>
+<p>Put the two together. Accuracy is the top AI complaint, and inconsistent data is the top data-quality problem. If sales means one thing in your accounting software and another in your booking system, any dashboard or AI assistant will display or repeat the disagreement. That is why this plan spends its middle third on definitions and one source of truth before anything gets built.</p>
+<blockquote class="blockquote">
+<p><strong>You do not need a data scientist yet.</strong> The median data scientist earned $120,230 in May 2025, according to BLS, before benefits and recruiting. Most small and mid-sized businesses can reach reliable reporting without that hire. See <a href="../resources/data-analyst-vs-data-scientist">data analyst vs data scientist</a> for when you do.</p>
+</blockquote>
+</section>
+<section id="the-90-days-at-a-glance" class="level2">
+<h2 class="anchored" data-anchor-id="the-90-days-at-a-glance">The 90 days at a glance</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Days</th>
+<th>Stage</th>
+<th>What you produce</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1 to 14</td>
+<td>Decide</td>
+<td>A list of five decisions and the question behind each</td>
+</tr>
+<tr class="even">
+<td>15 to 45</td>
+<td>Define and connect</td>
+<td>A metric dictionary, a data inventory and one weekly data file</td>
+</tr>
+<tr class="odd">
+<td>46 to 75</td>
+<td>Build and check</td>
+<td>A one-page dashboard that reconciles to your accounts</td>
+</tr>
+<tr class="even">
+<td>76 to 90</td>
+<td>Run and decide</td>
+<td>A weekly review habit and a decision on tools, AI and outside help</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="days-1-to-14-choose-five-decisions" class="level2">
+<h2 class="anchored" data-anchor-id="days-1-to-14-choose-five-decisions">Days 1 to 14: choose five decisions</h2>
+<p>Write down five decisions you make repeatedly where you wish you had better numbers. For example:</p>
+<ol type="1">
+<li>Which customers deserve more of our time?</li>
+<li>When do we need to hire or order stock?</li>
+<li>Which services are actually profitable?</li>
+<li>Which marketing brings in good customers?</li>
+<li>Who is about to leave?</li>
+</ol>
+<p>Turn each into a question the data must answer, and note which systems hold the answer.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Decision</th>
+<th>Question the data must answer</th>
+<th>Systems involved</th>
+<th>Who decides</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Hire or order stock</td>
+<td>What demand do we expect in the next 8 weeks?</td>
+<td>Booking system, accounting</td>
+<td>Owner</td>
+</tr>
+<tr class="even">
+<td>Which services to push</td>
+<td>Which services have the best margin?</td>
+<td>Accounting, time sheets</td>
+<td>Owner</td>
+</tr>
+</tbody>
+</table>
+<blockquote class="blockquote">
+<p><strong>Owner tip.</strong> If you cannot say what you would do differently after seeing a number, you do not need that number yet.</p>
+</blockquote>
+<p>Our <a href="../resources/weekly-business-scorecard-7-numbers">weekly scorecard</a> gives you seven ready-made starting numbers, and our <a href="../resources/customer-retention-math-small-business">retention guide</a> covers the one most owners skip.</p>
+</section>
+<section id="days-15-to-45-define-and-connect" class="level2">
+<h2 class="anchored" data-anchor-id="days-15-to-45-define-and-connect">Days 15 to 45: define and connect</h2>
+<p>This is the stage the NASA story is about.</p>
+<section id="write-a-metric-dictionary" class="level3">
+<h3 class="anchored" data-anchor-id="write-a-metric-dictionary">Write a metric dictionary</h3>
+<p>For every number you plan to track, write one sentence that says exactly what it is, which system it comes from, and who owns it.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Metric</th>
+<th>Definition</th>
+<th>Source system</th>
+<th>Owner</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Revenue</td>
+<td>Invoiced amount excluding tax, by invoice date</td>
+<td>Accounting software</td>
+<td>Bookkeeper</td>
+</tr>
+<tr class="even">
+<td>Customer</td>
+<td>Anyone who has paid us in the last 12 months</td>
+<td>Accounting software</td>
+<td>Owner</td>
+</tr>
+<tr class="odd">
+<td>Booking</td>
+<td>Appointment confirmed and deposit received</td>
+<td>Booking system</td>
+<td>Office manager</td>
+</tr>
+<tr class="even">
+<td>New customer</td>
+<td>First payment ever received, by payment date</td>
+<td>Accounting software</td>
+<td>Owner</td>
+</tr>
+</tbody>
+</table>
+<p>Watch for words with more than one meaning. “Revenue” might mean invoiced, paid or recognized. “Customer” might mean a person, a household or a company. “Booking” might mean requested or confirmed. Each choice is a unit, and a mismatch is a Mars Climate Orbiter in miniature.</p>
+</section>
+<section id="take-a-data-inventory" class="level3">
+<h3 class="anchored" data-anchor-id="take-a-data-inventory">Take a data inventory</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Where the data lives</th>
+<th>How you get it out</th>
+<th>How often it updates</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Sales by service</td>
+<td>Booking system</td>
+<td>Weekly export (CSV)</td>
+<td>Daily</td>
+</tr>
+<tr class="even">
+<td>Costs by service</td>
+<td>Accounting software</td>
+<td>Monthly report</td>
+<td>Monthly</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="name-one-owner-for-each-fact" class="level3">
+<h3 class="anchored" data-anchor-id="name-one-owner-for-each-fact">Name one owner for each fact</h3>
+<p>Customer names live in one system. Revenue lives in one system. Everything else copies from it. When two systems disagree, the owner system wins.</p>
+</section>
+<section id="pull-the-data-together-once-a-week" class="level3">
+<h3 class="anchored" data-anchor-id="pull-the-data-together-once-a-week">Pull the data together once a week</h3>
+<p>A scheduled export into one spreadsheet is a good first version. Put each export on its own tab, add a tab for the dictionary and a tab for the scorecard, and keep the formulas visible.</p>
+<p>If you want a team to build this layer, Scape’s <a href="https://www.scapedatasolutions.com/services/category/data-engineering">data engineering and BI tools services</a> cover pipelines, warehouses and data quality assessments.</p>
+</section>
+</section>
+<section id="days-46-to-75-build-and-check" class="level2">
+<h2 class="anchored" data-anchor-id="days-46-to-75-build-and-check">Days 46 to 75: build and check</h2>
+<section id="build-one-page-with-no-more-than-seven-numbers" class="level3">
+<h3 class="anchored" data-anchor-id="build-one-page-with-no-more-than-seven-numbers">Build one page, with no more than seven numbers</h3>
+<ul>
+<li>One page. If it scrolls for long, nobody reads it.</li>
+<li>Every number has a target or a red-flag line.</li>
+<li>Every number has a named owner who explains it when it moves.</li>
+<li>Show the last twelve weeks, not just today.</li>
+</ul>
+</section>
+<section id="reconcile-before-you-trust-it" class="level3">
+<h3 class="anchored" data-anchor-id="reconcile-before-you-trust-it">Reconcile before you trust it</h3>
+<p>This is the check NASA’s process lacked. Before anyone uses the page, test it against something independent.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Check</th>
+<th>Method</th>
+<th>Pass if</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Revenue</td>
+<td>Compare last month’s total with the accounting report</td>
+<td>The difference is explained to the dollar</td>
+</tr>
+<tr class="even">
+<td>Customers</td>
+<td>Compare customer count with a manual sample of 20</td>
+<td>Counts match your definition</td>
+</tr>
+<tr class="odd">
+<td>Bookings</td>
+<td>Compare with the calendar for one week</td>
+<td>Every booking is accounted for</td>
+</tr>
+</tbody>
+</table>
+<p>If a check fails, fix the definition or the data, not the check. Keep a log of what you found.</p>
+</section>
+<section id="add-retention-and-cost-per-customer" class="level3">
+<h3 class="anchored" data-anchor-id="add-retention-and-cost-per-customer">Add retention and cost per customer</h3>
+<p>See our <a href="../resources/customer-retention-math-small-business">customer retention math guide</a> for the formulas and a cohort table.</p>
+</section>
+<section id="choose-a-tool-when-a-spreadsheet-stops-being-enough" class="level3">
+<h3 class="anchored" data-anchor-id="choose-a-tool-when-a-spreadsheet-stops-being-enough">Choose a tool when a spreadsheet stops being enough</h3>
+<p>When manual assembly takes too long, compare tools in <a href="../resources/power-bi-vs-tableau-2026">Power BI vs Tableau</a> and <a href="../resources/power-bi-pricing-2026-real-cost">Power BI pricing</a>, or use Scape’s <a href="https://www.scapedatasolutions.com/order?service=dashboard-development&amp;service_name=Dashboard+development">dashboard development service</a>. As an illustration of scale, Power BI Pro is listed at $14 per user per month on Microsoft’s US page, so five users cost $840 a year. That is our arithmetic, and viewers each need a licence on that plan.</p>
+</section>
+</section>
+<section id="days-76-to-90-run-it-then-decide-where-ai-fits" class="level2">
+<h2 class="anchored" data-anchor-id="days-76-to-90-run-it-then-decide-where-ai-fits">Days 76 to 90: run it, then decide where AI fits</h2>
+<section id="hold-a-20-minute-weekly-review" class="level3">
+<h3 class="anchored" data-anchor-id="hold-a-20-minute-weekly-review">Hold a 20-minute weekly review</h3>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Minutes</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>0 to 5</td>
+<td>Read the numbers aloud, red ones first</td>
+</tr>
+<tr class="even">
+<td>5 to 15</td>
+<td>For each red number: cause, action, owner, date</td>
+</tr>
+<tr class="odd">
+<td>15 to 20</td>
+<td>Check last week’s actions and close or carry them</td>
+</tr>
+</tbody>
+</table>
+<p>After a month, you will know which numbers you actually use and which you can drop.</p>
+</section>
+<section id="then-ask-where-ai-helps" class="level3">
+<h3 class="anchored" data-anchor-id="then-ask-where-ai-helps">Then ask where AI helps</h3>
+<p>The Fed data shows what small firms use AI for most: writing and marketing, individual productivity, and planning or analysis. The first two need no data foundation. The third needs one, and is also where accuracy matters most. A reasonable test: ask the assistant questions where you already know the answer from your reconciled dashboard. If it gets those wrong, it is not ready to answer the ones you do not know.</p>
+<p>To choose use cases, <a href="https://ai-solutions.scapedatasolutions.com/services/ai-strategy">Scape AI’s strategy service</a> scores use cases by value and effort and checks data readiness. Its <a href="https://ai-solutions.scapedatasolutions.com/for/small-business">small business page</a> describes practical AI projects with predictable scope and cost, and its <a href="https://ai-solutions.scapedatasolutions.com/guides">guides</a> cover topics such as chatbot cost and how to evaluate a model before production. You can try its live demos in the <a href="https://ai-solutions.scapedatasolutions.com/lab">AI Lab</a>.</p>
+</section>
+<section id="decide-what-to-buy" class="level3">
+<h3 class="anchored" data-anchor-id="decide-what-to-buy">Decide what to buy</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Situation</th>
+<th>Reasonable next step</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>The weekly sheet works and takes under an hour</td>
+<td>Keep it. Do not buy anything yet.</td>
+</tr>
+<tr class="even">
+<td>Assembly takes half a day or more</td>
+<td>Add a dashboard tool and an automated feed</td>
+</tr>
+<tr class="odd">
+<td>Two systems keep disagreeing</td>
+<td>Get help with integration and data quality</td>
+</tr>
+<tr class="even">
+<td>You want to predict demand or churn</td>
+<td>Make sure you have 2 or more years of clean history, then consider modelling</td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+<section id="what-it-costs" class="level2">
+<h2 class="anchored" data-anchor-id="what-it-costs">What it costs</h2>
+<p>A spreadsheet version costs mostly your time: expect a few hours a week in the first month, then under an hour. A dashboard tool adds licence fees, covered in our pricing guides. For outside help, see how projects are priced in <a href="../resources/data-analytics-cost-usa-uk-canada-australia">analytics costs across the US, UK, Canada and Australia</a>. To compare hiring with consulting, read <a href="../resources/data-analyst-vs-data-scientist">data analyst vs data scientist</a>.</p>
+</section>
+<section id="common-mistakes" class="level2">
+<h2 class="anchored" data-anchor-id="common-mistakes">Common mistakes</h2>
+<p><strong>Choosing the tool first.</strong> A tool does not fix inconsistent definitions.</p>
+<p><strong>Tracking too much.</strong> More than seven numbers dilutes attention.</p>
+<p><strong>No owner.</strong> A number nobody explains is a number nobody trusts.</p>
+<p><strong>Skipping reconciliation.</strong> This is the one step NASA’s process lacked.</p>
+<p><strong>Treating AI as a shortcut.</strong> It inherits the quality of your data.</p>
+</section>
+<section id="signs-you-are-ready-for-outside-help" class="level2">
+<h2 class="anchored" data-anchor-id="signs-you-are-ready-for-outside-help">Signs you are ready for outside help</h2>
+<ul>
+<li>Weekly reports take more than half a day to assemble.</li>
+<li>Two people give different answers to the same question.</li>
+<li>You are about to buy a tool without a list of questions it should answer.</li>
+<li>You want to predict something, such as demand or churn, and have a couple of years of clean history.</li>
+</ul>
+<p>If any apply, <a href="../contact">contact us</a>. We start with your five decisions, not a software pitch.</p>
+</section>
+<section id="if-you-are-doing-this-for-a-dissertation" class="level2">
+<h2 class="anchored" data-anchor-id="if-you-are-doing-this-for-a-dissertation">If you are doing this for a dissertation</h2>
+<p>The same discipline applies to research. A codebook that defines every variable plays the role of the metric dictionary, and checking a model’s assumptions before reporting results plays the role of reconciliation. If you are a graduate student who needs help with the analysis chapter, Scape runs a separate site, <a href="https://thesis.scapedatasolutions.com/">ThesisDataAnalysis.com</a>, which describes Chapter 4 data analysis help covering SPSS statistical testing, APA tables, assumption checks and results interpretation. See its <a href="https://thesis.scapedatasolutions.com/services">services</a> and <a href="https://thesis.scapedatasolutions.com/data-analysis-services">thesis support</a> pages.</p>
+</section>
+<section id="evidence-notes" class="level2">
+<h2 class="anchored" data-anchor-id="evidence-notes">Evidence notes</h2>
+<p><strong>Strong:</strong> the NASA findings, which come from the Mishap Investigation Board’s Phase I report and NASA’s own statements. The Fed AI findings, from a survey of 6,525 employer firms.</p>
+<p><strong>Moderate:</strong> the Fed sample is non-random though weighted. The Gartner figures are widely cited but come from 2020 research on large organizations, and I could only read them through Gartner’s own pages and press summaries, not the full report. The $125 million figure is from IEEE Spectrum’s account.</p>
+<p><strong>Our judgement, not research:</strong> the 90-day sequence, the timings, the templates and the reconciliation checks. The analogy between NASA’s units mismatch and everyday metric definitions is ours.</p>
+</section>
+<section id="faq" class="level2">
+<h2 class="anchored" data-anchor-id="faq">FAQ</h2>
+<p><strong>Do I need a data scientist?</strong> Probably not yet. Reporting and clean data come first, prediction later and only with enough history.</p>
+<p><strong>How much data do I need to start?</strong> Enough to answer your five questions. Last year’s invoices and bookings are often a good start.</p>
+<p><strong>Can I do this in Excel or Google Sheets?</strong> Yes, for the first 90 days. Move to a dashboard tool when manual assembly becomes the bottleneck.</p>
+<p><strong>What if my data is messy?</strong> Everyone’s is. The metric dictionary and reconciliation steps fix more than any software.</p>
+<p><strong>How long should the weekly review take?</strong> Twenty minutes. If it runs longer, you are tracking too many things.</p>
+</section>
+<section id="related-reading" class="level2">
+<h2 class="anchored" data-anchor-id="related-reading">Related reading</h2>
+<ul>
+<li><a href="../resources/weekly-business-scorecard-7-numbers">The Monday scorecard: 7 numbers to check weekly</a></li>
+<li><a href="../resources/customer-retention-math-small-business">Customer retention math</a></li>
+<li><a href="../resources/data-analyst-vs-data-scientist">Data analyst vs data scientist</a></li>
+</ul>
+</section>
+<section id="sources" class="level2">
+<h2 class="anchored" data-anchor-id="sources">Sources</h2>
+<ul>
+<li><a href="https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf">NASA: Mars Climate Orbiter Mishap Investigation Board Phase I Report (1999)</a></li>
+<li><a href="https://nssdc.gsfc.nasa.gov/planetary/text/mco_pr_19991110.txt">NASA press release on the board’s report, November 10, 1999</a></li>
+<li><a href="https://www.jpl.nasa.gov/news/mars-climate-orbiter-team-finds-likely-cause-of-loss/">NASA JPL: Mars Climate Orbiter team finds likely cause of loss</a></li>
+<li><a href="https://spectrum.ieee.org/why-the-mars-probe-went-off-course">IEEE Spectrum: Why the Mars probe went off course</a></li>
+<li><a href="https://www.fedsmallbusiness.org/-/media/project/clevelandfedtenant/fsbsite/reports/2026/2026-report-on-employer-firms/2026-report-on-employer-firms.pdf">Federal Reserve Banks: 2026 Report on Employer Firms (AI findings, pages 26 to 28)</a></li>
+<li><a href="https://www.gartner.com/en/data-analytics/topics/data-quality">Gartner: Data quality best practices</a></li>
+<li><a href="https://www.gartner.com/en/newsroom/press-releases/2022-11-07-gartner-data-analytics-summit-2022-sydney-day-1-highlights">Gartner Data and Analytics Summit 2022 Sydney: day 1 highlights</a></li>
+<li><a href="https://www.bls.gov/ooh/math/data-scientists.htm">BLS: Data Scientists, Occupational Outlook Handbook</a></li>
+<li><a href="https://www.microsoft.com/en-us/power-platform/products/power-bi/pricing">Microsoft: Power BI pricing (US)</a></li>
+</ul>
+</section>
+
+</main>
+<!-- /main column -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

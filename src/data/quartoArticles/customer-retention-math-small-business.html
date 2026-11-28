@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>customer-retention-math-small-business</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="customer-retention-math-small-business_files/libs/clipboard/clipboard.min.js"></script>
+<script src="customer-retention-math-small-business_files/libs/quarto-html/quarto.js" type="module"></script>
+<script src="customer-retention-math-small-business_files/libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="customer-retention-math-small-business_files/libs/quarto-html/popper.min.js"></script>
+<script src="customer-retention-math-small-business_files/libs/quarto-html/tippy.umd.min.js"></script>
+<script src="customer-retention-math-small-business_files/libs/quarto-html/anchor.min.js"></script>
+<link href="customer-retention-math-small-business_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="customer-retention-math-small-business_files/libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="customer-retention-math-small-business_files/libs/bootstrap/bootstrap.min.js"></script>
+<link href="customer-retention-math-small-business_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="customer-retention-math-small-business_files/libs/bootstrap/bootstrap-72e56b457523a0690d5c1d29925df435.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+
+
+<link rel="stylesheet" href="../styles.css">
+</head>
+
+<body class="fullcontent quarto-light">
+
+<div id="quarto-content" class="page-columns page-rows-contents page-layout-article">
+
+<main class="content" id="quarto-document-content">
+
+
+
+
+<p>In 1990, Harvard Business Review published a case that has been quoted in strategy decks ever since. MBNA America, a Delaware credit card company, had cut its customer defection rate to about 5 percent a year, half the average for the rest of its industry. Over eight years, without making any acquisitions, its industry ranking rose from 38 to 4 and its profits grew sixteenfold. The same article reported that when MBNA halved a 10 percent defection rate, profits rose 125 percent.</p>
+<p>That is the origin of the most repeated number in customer retention: that a five-point improvement can lift profits by 25 to 95 percent. It is also a number most owners cannot use as given, because it comes from large service companies in 1990, and because the article’s own abstract says the size of the effect varies by company and industry.</p>
+<p>This guide does three things. It shows you what the research actually said and where it stops applying. It builds a simple model, with all arithmetic shown, so you can see how a few points of retention compound in a business your size. And it gives you a measurement and action plan: how to calculate retention, find where customers leave, work out which customers are worth keeping, and test whether a change worked.</p>
+<section id="what-the-research-actually-says" class="level2">
+<h2 class="anchored" data-anchor-id="what-the-research-actually-says">What the research actually says</h2>
+<p>The original article is “Zero Defections: Quality Comes to Services” by Frederick Reichheld of Bain &amp; Company and W. Earl Sasser of Harvard Business School, published in September 1990. Its central argument is that customers who leave are a service company’s version of scrap, and that defections can matter more to profits than scale, market share or unit costs.</p>
+<p><strong>The headline results are industry-specific.</strong> According to the article’s abstract, reducing the defection rate by 5 percent produced 85 percent more profit in one bank’s branch system, 50 percent more in an insurance brokerage and 30 percent more in an auto-service chain. These figures, not a single universal one, are where the later “25 to 85 percent” range came from. Bain’s own summary of the article went further and said companies can raise profits by almost 100 percent by retaining just 5 percent more customers. A separate 1990 paper in the <em>Journal of Retail Banking</em>, by Reichheld and David Kenny, reported a swing of 25 to 80 percent across more than two dozen service businesses. The “25 to 95 percent” version is what spread afterwards.</p>
+<p><strong>The mechanism is that customers get more profitable over time.</strong> The 1990 article’s central figure, reproduced in marketing textbooks, breaks a customer’s profit into base profit, increased usage, reduced operating costs, referrals and price premium, each growing with the length of the relationship. If those effects do not apply to your business, the payoff from retention is smaller.</p>
+<p><strong>Defection rates also tell you where to look.</strong> Bain’s summary of the article says that soliciting feedback from defecting customers lets companies find the weaknesses that matter and strengthen them before profits dwindle. That makes the defection rate a diagnostic, not just a score.</p>
+</section>
+<section id="what-the-research-does-not-say" class="level2">
+<h2 class="anchored" data-anchor-id="what-the-research-does-not-say">What the research does not say</h2>
+<p>Three limits matter if you run a small business.</p>
+<p><strong>1. It is old and mostly from large service companies.</strong> The famous results come from banks, credit cards, brokerages and an auto-service chain. They show where retention can matter most. They are not a forecast for your business.</p>
+<p><strong>2. It depends on your starting margin and retention.</strong> A critical review of loyalty research published by Ipsos argues that for profits to rise 25 to 85 percent from five points of retention, a company’s pre-existing profit margin would have to be very low, and that the gain is highly contingent on its current retention rate. This is a commentary, not a replication, but its logic is sound arithmetic: the smaller your starting margin, the larger a given dollar gain looks as a percentage.</p>
+<p><strong>3. Not every customer is worth keeping.</strong> The same Ipsos review reports activity-based costing research finding that profits are far more skewed than revenue. It says the most profitable 20 percent of customers can contribute 150 to 300 percent of total profits, while the least profitable 20 percent can subtract 50 to 200 percent. Its example is a Turkish grocery retailer, Tansas, which found loyalty-card members bought no more and no more often than non-members. HBR’s Amy Gallo made a related point in 2014 under the title “The Value of Keeping the Right Customers.” She noted that acquiring a customer costs anywhere from five to 25 times more than retaining one, depending on which study you believe and which industry you are in.</p>
+<p>The practical reading: retention matters, the right customers matter more, and a loyalty scheme is not a retention strategy.</p>
+</section>
+<section id="the-same-pressure-in-small-business-data" class="level2">
+<h2 class="anchored" data-anchor-id="the-same-pressure-in-small-business-data">The same pressure in small-business data</h2>
+<p>In the Federal Reserve’s 2025 Small Business Credit Survey, reaching customers and growing sales was the most common operational challenge small employer firms reported. Only 39.7 percent of firms said revenue grew in the previous twelve months. If winning customers is hard, losing them hurts twice. That is the case for measuring retention alongside acquisition. The Fed survey is a weighted convenience sample, so read it as a strong indication.</p>
+</section>
+<section id="a-model-you-can-run-yourself" class="level2">
+<h2 class="anchored" data-anchor-id="a-model-you-can-run-yourself">A model you can run yourself</h2>
+<p>All figures from here on are illustrative, built to show how the arithmetic works. The model assumes you win a fixed 80 new customers a year and each customer produces $600 in gross profit annually.</p>
+<p><strong>Customers next year = this year’s customers × retention rate + new customers.</strong></p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Year</th>
+<th>80% retention</th>
+<th>85% retention</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Start</td>
+<td>400</td>
+<td>400</td>
+</tr>
+<tr class="even">
+<td>1</td>
+<td>400</td>
+<td>420</td>
+</tr>
+<tr class="odd">
+<td>2</td>
+<td>400</td>
+<td>437</td>
+</tr>
+<tr class="even">
+<td>3</td>
+<td>400</td>
+<td>451</td>
+</tr>
+<tr class="odd">
+<td>4</td>
+<td>400</td>
+<td>464</td>
+</tr>
+<tr class="even">
+<td>5</td>
+<td>400</td>
+<td>474</td>
+</tr>
+<tr class="odd">
+<td>Long-run level</td>
+<td>400</td>
+<td>533</td>
+</tr>
+</tbody>
+</table>
+<p>The long-run level is new customers divided by the churn rate: 80 ÷ 0.20 = 400, and 80 ÷ 0.15 = 533.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th></th>
+<th>80% retention</th>
+<th>85% retention</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Customers in year 5</td>
+<td>400</td>
+<td>474</td>
+</tr>
+<tr class="even">
+<td>Gross profit in year 5 (× $600)</td>
+<td>$240,000</td>
+<td>$284,502</td>
+</tr>
+<tr class="odd">
+<td>Long-run gross profit</td>
+<td>$240,000</td>
+<td>$320,000</td>
+</tr>
+</tbody>
+</table>
+<p>After five years, the 85 percent business has 74 more customers and about $44,500 more annual gross profit. Over the long run, the gap is $80,000 a year, from the same 80 new customers a year and the same marketing budget. This is our own arithmetic on made-up inputs. It assumes constant acquisition and constant profit per customer, so treat it as a demonstration of compounding, not a forecast.</p>
+</section>
+<section id="lifetime-value-and-what-you-can-afford-to-spend" class="level2">
+<h2 class="anchored" data-anchor-id="lifetime-value-and-what-you-can-afford-to-spend">Lifetime value, and what you can afford to spend</h2>
+<p>Expected customer lifetime is roughly 1 divided by the churn rate.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Retention</th>
+<th>Churn</th>
+<th>Expected lifetime</th>
+<th>Lifetime gross profit (at $600 a year)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>70%</td>
+<td>30%</td>
+<td>3.3 years</td>
+<td>$2,000</td>
+</tr>
+<tr class="even">
+<td>80%</td>
+<td>20%</td>
+<td>5.0 years</td>
+<td>$3,000</td>
+</tr>
+<tr class="odd">
+<td>85%</td>
+<td>15%</td>
+<td>6.7 years</td>
+<td>$4,000</td>
+</tr>
+<tr class="even">
+<td>90%</td>
+<td>10%</td>
+<td>10.0 years</td>
+<td>$6,000</td>
+</tr>
+<tr class="odd">
+<td>95%</td>
+<td>5%</td>
+<td>20.0 years</td>
+<td>$12,000</td>
+</tr>
+</tbody>
+</table>
+<p>The curve is steep at the top. Moving from 90 to 95 percent doubles lifetime value, which is the arithmetic behind MBNA’s 5 percent defection rate: a company with half the industry’s churn can afford to spend more to win customers than its rivals can. Compare lifetime value with the cost-per-customer figure on your <a href="../resources/weekly-business-scorecard-7-numbers">weekly scorecard</a>. If a customer is worth $4,000 rather than $3,000, you can justify spending more to win and look after them.</p>
+</section>
+<section id="measure-it-properly" class="level2">
+<h2 class="anchored" data-anchor-id="measure-it-properly">Measure it properly</h2>
+<p><strong>Retention rate:</strong> customers at the start of the period who are still customers at the end, divided by customers at the start. New customers do not count.</p>
+<p><strong>Repeat purchase rate:</strong> for businesses with irregular buying, customers who bought more than once, divided by all customers in the period.</p>
+<p><strong>Return within 90 days:</strong> useful for shops and services where one-time buying is common.</p>
+<p><strong>Revenue retention versus customer retention:</strong> if you sell contracts of different sizes, track both. Losing one large account can matter more than losing five small ones.</p>
+<section id="build-a-cohort-table" class="level3">
+<h3 class="anchored" data-anchor-id="build-a-cohort-table">Build a cohort table</h3>
+<p>List customers by the month they started, then mark whether each is still active after 3, 6 and 12 months.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Start month</th>
+<th>Customers</th>
+<th>Active at 3 months</th>
+<th>At 6</th>
+<th>At 12</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>January</td>
+<td>40</td>
+<td>36</td>
+<td>31</td>
+<td>27</td>
+</tr>
+<tr class="even">
+<td>February</td>
+<td>35</td>
+<td>33</td>
+<td>28</td>
+<td>24</td>
+</tr>
+</tbody>
+</table>
+<p>These rows are examples for layout. Read the table like this: if many customers leave after the first purchase, look at onboarding or fit. If they leave near the twelve-month mark, suspect price, a competitor or a service failure. If January customers hold up better than February ones, find out what changed.</p>
+</section>
+</section>
+<section id="find-out-which-customers-are-worth-keeping" class="level2">
+<h2 class="anchored" data-anchor-id="find-out-which-customers-are-worth-keeping">Find out which customers are worth keeping</h2>
+<p>Before spending to retain anyone, rank customers by profit, not revenue.</p>
+<ol type="1">
+<li>List your customers with revenue over the last 12 months.</li>
+<li>Subtract the direct cost of serving each: delivery time, discounts, refunds, support hours.</li>
+<li>Sort by profit and look at the top and bottom fifths.</li>
+</ol>
+<p>You will often find a group at the bottom who take disproportionate time or discounts. You do not have to fire them, but you should stop spending retention effort on them. The aim, in the original article’s own words, was keeping every customer you can <em>profitably</em> serve.</p>
+</section>
+<section id="what-to-do-with-the-answer" class="level2">
+<h2 class="anchored" data-anchor-id="what-to-do-with-the-answer">What to do with the answer</h2>
+<p><strong>Ask people who leave.</strong> Per Bain’s summary, this was the article’s own recommendation. A one-question call is enough: “What made you stop?” Keep a log of the reasons, tally them quarterly, and fix the top one.</p>
+<p><strong>Fix the first 30 days.</strong> Early departures are usually the cheapest to prevent. A welcome call or a first-month checklist often matters more than a discount.</p>
+<p><strong>Do not buy loyalty with discounts alone.</strong> The Tansas finding is a warning that a loyalty card can reward behavior you already had.</p>
+<p><strong>Measure before and after.</strong> If you change your follow-up routine, compare retention for customers who joined before and after it. Without that comparison, you cannot tell whether it worked.</p>
+<p><strong>Use industry-specific levers.</strong> In healthcare practices, missed and cancelled appointments are a leading indicator of retention: see <a href="../resources/how-to-reduce-patient-no-shows-in-dental-clinics">how to reduce patient no-shows</a>, <a href="../resources/how-to-reduce-appointment-cancellations-at-your-dental-practice">how to reduce appointment cancellations</a> and <a href="../resources/how-to-improve-treatment-plan-acceptance-rates">how to improve treatment plan acceptance</a>. For veterinary clinics, see <a href="../resources/how-to-measure-veterinary-clinic-performance">how to measure clinic performance</a>, and for the economics of demand in dental practices, <a href="../resources/dental-practice-analytics-guide">dental practice analytics</a>.</p>
+</section>
+<section id="a-30-day-retention-plan" class="level2">
+<h2 class="anchored" data-anchor-id="a-30-day-retention-plan">A 30-day retention plan</h2>
+<p><strong>Week 1:</strong> calculate your retention rate for the last 12 months and your repeat rate. Write down the definition you used.</p>
+<p><strong>Week 2:</strong> build the cohort table for the last 12 months of new customers.</p>
+<p><strong>Week 3:</strong> rank customers by profit and call five who left in the last six months with the one-question script.</p>
+<p><strong>Week 4:</strong> choose one fix, such as a welcome call, and decide how you will compare customers before and after.</p>
+</section>
+<section id="common-mistakes" class="level2">
+<h2 class="anchored" data-anchor-id="common-mistakes">Common mistakes</h2>
+<p>Counting new customers as retained ones. Using one blended rate for very different customer types. Treating a good month as a trend. Celebrating retention without checking margin, because keeping unprofitable customers is not a win. And spending on a loyalty scheme before finding out why people leave.</p>
+</section>
+<section id="where-we-can-help" class="level2">
+<h2 class="anchored" data-anchor-id="where-we-can-help">Where we can help</h2>
+<p>Cohort and retention reporting is tedious by hand, because the data sits in invoicing, booking and payment systems. Scape builds it as part of its <a href="https://www.scapedatasolutions.com/business-intel">business intelligence work</a> and lists customer churn and lifetime value analysis under its <a href="https://www.scapedatasolutions.com/services/category/retail">retail and e-commerce services</a>. If you want to go from measuring churn to predicting it, <a href="https://ai-solutions.scapedatasolutions.com/services/ai-analytics">Scape AI</a> offers predictive analytics, and its <a href="https://ai-solutions.scapedatasolutions.com/industries/telecom">telecom page</a> lists churn prediction, while its <a href="https://ai-solutions.scapedatasolutions.com/industries/retail">retail page</a> covers demand forecasting and personalization. Do the measuring first: prediction needs a clean history, as our <a href="../resources/use-your-data-without-hiring-analyst-90-day-plan">90-day data plan</a> explains. <a href="../contact">Contact us</a> to talk it through.</p>
+</section>
+<section id="if-you-are-studying-retention-for-a-thesis" class="level2">
+<h2 class="anchored" data-anchor-id="if-you-are-studying-retention-for-a-thesis">If you are studying retention for a thesis</h2>
+<p>Comparing cohorts, or testing whether customers who received a new follow-up routine stayed longer, are statistical questions with assumptions to check, not just percentages to report. Graduate students working on churn or retention can find analysis support at Scape’s <a href="https://thesis.scapedatasolutions.com/">ThesisDataAnalysis.com</a>, which describes SPSS testing, APA-style tables and assumption checks, or its <a href="https://thesis.scapedatasolutions.com/data-analysis-services">thesis support page</a>.</p>
+</section>
+<section id="evidence-notes" class="level2">
+<h2 class="anchored" data-anchor-id="evidence-notes">Evidence notes</h2>
+<p><strong>Strong:</strong> the MBNA case and the 1990 industry results, which come from the HBR article’s abstract and Bain’s published summary. The arithmetic, which follows from the stated inputs.</p>
+<p><strong>Moderate:</strong> the Ipsos commentary on profit skew and loyalty myths is a consultancy review of other research, not a primary study. I could not read the full HBR article, so the five-component profit breakdown comes from a marketing textbook reproduction of its figure.</p>
+<p><strong>Our judgement, not research:</strong> the business figures in the tables, the cohort rows and the 30-day plan. The model assumes constant acquisition and constant profit per customer.</p>
+</section>
+<section id="faq" class="level2">
+<h2 class="anchored" data-anchor-id="faq">FAQ</h2>
+<p><strong>Is 5% more retention realistic?</strong> It depends on your starting point and what you fix. Treat five points as a test target, not a forecast.</p>
+<p><strong>What is a good retention rate?</strong> It varies by industry. MBNA’s roughly 95 percent retention meant half the churn of its industry. Compare yourself with your own history first.</p>
+<p><strong>Is retention more important than finding new customers?</strong> Both matter. Retention is often cheaper to improve and makes every acquisition dollar go further, but only for customers who are profitable.</p>
+<p><strong>Does this work for mostly one-time buyers?</strong> Less so. Track repeat purchase rate and returns within 90 days instead.</p>
+<p><strong>How do I know a loyalty program is working?</strong> Compare members with similar non-members before you launch. The Tansas result shows why.</p>
+</section>
+<section id="related-reading" class="level2">
+<h2 class="anchored" data-anchor-id="related-reading">Related reading</h2>
+<ul>
+<li><a href="../resources/weekly-business-scorecard-7-numbers">The Monday scorecard: 7 numbers to check weekly</a></li>
+<li><a href="../resources/use-your-data-without-hiring-analyst-90-day-plan">How to use your data without hiring an analyst</a></li>
+<li><a href="../resources/dental-practice-analytics-guide">Dental practice analytics: measuring cancellations and real demand</a></li>
+</ul>
+</section>
+<section id="sources" class="level2">
+<h2 class="anchored" data-anchor-id="sources">Sources</h2>
+<ul>
+<li><a href="https://www.bain.com/insights/zero-defections-quality-comes-to-services-harvard-business-review-hbr/">Harvard Business Review: Zero Defections, Quality Comes to Services (1990)</a></li>
+<li><a href="https://search.worldcat.org/title/117267931">WorldCat record with the article abstract (industry results)</a></li>
+<li><a href="https://www.bain.com/el/insights/zero-defections-quality-comes-to-services-harvard-business-review-hbr/">Bain &amp; Company: Zero defections summary</a></li>
+<li><a href="https://go.gale.com/ps/anonymous?id=GALE%7CA9295626">Reichheld and Kenny, “The hidden advantages of customer retention,” Journal of Retail Banking, 1990</a></li>
+<li><a href="https://hbr.org/2014/10/the-value-of-keeping-the-right-customers">Amy Gallo, “The Value of Keeping the Right Customers,” HBR, 2014</a></li>
+<li><a href="https://www.ipsos.com/en-us/shattering-myths-customer-loyalty">Ipsos: Shattering the Myths of Customer Loyalty</a></li>
+<li><a href="https://www.cio.com/article/270943/it-organization-customer-relations-how-to-build-customer-loyalty-in-an-internet-world.html">CIO: Reichheld on customer loyalty</a></li>
+<li><a href="https://www.fedsmallbusiness.org/-/media/project/clevelandfedtenant/fsbsite/reports/2026/2026-report-on-employer-firms/2026-report-on-employer-firms.pdf">Federal Reserve Banks: 2026 Report on Employer Firms</a></li>
+</ul>
+</section>
+
+</main>
+<!-- /main column -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
