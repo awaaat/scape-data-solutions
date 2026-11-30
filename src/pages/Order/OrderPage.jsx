@@ -70,8 +70,8 @@ function buildSteps(svc, acad) {
       fields: [
         { key: "name", label: "Full name", required: true, autoComplete: "name", placeholder: "Your full name" },
         { key: "email", label: "Email", type: "email", required: true, autoComplete: "email", placeholder: "you@email.com" },
-        { key: "phone", label: "WhatsApp / phone", type: "tel", autoComplete: "tel", placeholder: "+254 700 000 000", hint: "Optional. Include the country code." },
-        { key: "country", label: "Country", autoComplete: "country-name", placeholder: "e.g. Kenya" },
+        { key: "phone", label: "WhatsApp / phone", type: "tel", autoComplete: "tel", placeholder: "+1 555 123 4567", hint: "Optional. Include the country code." },
+        { key: "country", label: "Country", autoComplete: "country-name", placeholder: "e.g. United States" },
       ] },
     { key: "scope", title: `What should ${name} cover?`, subtitle: "Tick everything you want included in this order.",
       fields: [
