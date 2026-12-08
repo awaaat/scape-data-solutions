@@ -1,31 +1,35 @@
+import MoneyPage from '../../../components/MoneyPage/MoneyPage';
 
-import SEO from '../../../components/SEO/SEO';
-import styles from './PythonAssignmentHelpPage.module.css';
-import { orderUrl, orderLabel } from "../../../components/OrderPush/orderLinks";
+const page = {
+  "slug": "python-assignment-help",
+  "h1": "Python Assignment Help",
+  "title": "Python Assignment Help: pandas, NumPy, scikit-learn",
+  "desc": "Help with a Python data assignment: debug code, use pandas and NumPy, build and evaluate models. Free quote in 24 hours.",
+  "intro": "A traceback you cannot read, or a model that scores suspiciously well. Get Python help that explains the cause.",
+  "problems": [
+    "What does this KeyError or ValueError mean?",
+    "How do I merge and clean data in pandas?",
+    "Is my model overfitting or leaking data?",
+    "Which evaluation metric should I report?"
+  ],
+  "gets": [
+    "Debugging walkthrough",
+    "pandas and NumPy data preparation",
+    "scikit-learn modelling and evaluation",
+    "Charts with matplotlib or seaborn"
+  ],
+  "faq": [
+    [
+      "Do you cover Jupyter notebooks?",
+      "Yes. Send the notebook and data."
+    ],
+    [
+      "What should I send for a quote?",
+      "The task brief, your code and your deadline."
+    ]
+  ]
+};
 
 export default function PythonAssignmentHelpPage() {
-  return (
-    <div className={styles.container}>
-      <SEO
-        title={"Python Assignment Help"}
-        description={"Expert help with Python Assignment Help, delivered fast — accurate results, clear explanations, and on-time delivery."}
-        keywords={"Python Assignment Help, assignment-help, data analytics services, Scape Technologies"}
-      />
-      <section style={{ padding: '4rem 0 5rem' }}>
-        <p style={{ textTransform: 'uppercase', fontSize: '.75rem', letterSpacing: '.08em', fontWeight: 600, color: 'var(--color-text-secondary, #64748b)', marginBottom: '.5rem' }}>{"assignment-help"}</p>
-        <h1 style={{ fontSize: 'clamp(1.8rem, 4vw, 2.6rem)', marginBottom: '.5rem' }}>{"Python Assignment Help"}</h1>
-        <p style={{ fontSize: '1.15rem', color: 'var(--color-text-secondary, #64748b)', marginBottom: '1.5rem' }}>{"Get it right, the first time"}</p>
-        <p style={{ maxWidth: '680px', lineHeight: 1.7, marginBottom: '2rem' }}>{"Expert help with Python Assignment Help, delivered fast — accurate results, clear explanations, and on-time delivery."}</p>
-        <ul style={{ display: 'grid', gap: '.6rem', maxWidth: '520px', marginBottom: '2.5rem', paddingLeft: '1.2rem' }}>
-          <li>{"Concept Walkthrough"}</li>
-          <li>{"Step-by-Step Solutions"}</li>
-          <li>{"Output Interpretation"}</li>
-          <li>{"Revision Support"}</li>
-        </ul>
-        <p>
-          <a href={orderUrl({ medium: "page-cta", content: "pythonassignmenthelp-1" })} style={{ display: 'inline-block', padding: '.75rem 1.6rem', borderRadius: '2px', background: 'var(--color-text, #0a0a0a)', color: 'var(--color-bg, #fff)', textDecoration: 'none', fontWeight: 500 }}>{orderLabel()}</a>
-        </p>
-      </section>
-    </div>
-  );
+  return <MoneyPage page={page} />;
 }

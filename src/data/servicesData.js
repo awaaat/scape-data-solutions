@@ -1927,10 +1927,10 @@ export const SERVICE_CARDS = [
   {
     "id": null,
     "category": "manufacturing",
-    "title": "Manufacturing KP Is",
+    "title": "Manufacturing KPIs",
     "href": "/services/manufacturing-kpis",
     "tagline": "Run leaner, smarter operations",
-    "description": "Data-driven Manufacturing KP Is that improves throughput, reduces downtime, and cuts operating costs.",
+    "description": "Data-driven Manufacturing KPIs that improve throughput, reduce downtime, and cut operating costs.",
     "demand": "Medium",
     "items": [
       "Process Monitoring",
@@ -3077,7 +3077,7 @@ export const SLUG_MAP = {
   "Machine Learning Consulting": "machine-learning-consulting",
   "Manufacturing Analytics": "manufacturing-analytics",
   "Manufacturing Forecasting": "manufacturing-forecasting",
-  "Manufacturing KP Is": "manufacturing-kpis",
+  "Manufacturing KPIs": "manufacturing-kpis",
   "Medical Claims Analytics": "medical-claims-analytics",
   "Meta Analysis Data Analysis": "meta-analysis-data-analysis",
   "Meta Analysis Services": "meta-analysis-services",

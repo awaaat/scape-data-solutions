@@ -59,7 +59,7 @@ const FEATURES = [
     title: "Data Analytics",
     tagline: "Know what happened, and why",
     icon: <BarChart3 size={22} />,
-    link: "/services",
+    link: "/services/category/analytics",
     desc: "Your sales, web traffic, and customer records already hold the answers. We clean them up and report on what is actually happening in the business.",
   },
   {
@@ -67,7 +67,7 @@ const FEATURES = [
     title: "ETL & Integration",
     tagline: "One home for scattered numbers",
     icon: <Server size={22} />,
-    link: "/services",
+    link: "/services/category/data-engineering",
     desc: "When sales, support, and inventory live in different tools, we connect them into one pipeline so nobody has to copy numbers between spreadsheets.",
   },
   {
@@ -75,7 +75,7 @@ const FEATURES = [
     title: "BI Dashboards",
     tagline: "Answers without the request queue",
     icon: <BarChart2 size={22} />,
-    link: "/services",
+    link: "/services/dashboard-development",
     desc: "We build dashboards your team can filter and explore themselves, so checking last week's numbers doesn't need an analyst.",
   },
   {
@@ -83,7 +83,7 @@ const FEATURES = [
     title: "Predictive Analytics",
     tagline: "See the curve before it bends",
     icon: <TrendingUp size={22} />,
-    link: "/services",
+    link: "/services/demand-forecasting",
     desc: "We build forecasting models from your history to flag demand changes and churn risk early enough to act on them.",
   },
 ];

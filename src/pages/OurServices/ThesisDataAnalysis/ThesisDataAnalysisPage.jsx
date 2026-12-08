@@ -1,31 +1,39 @@
+import MoneyPage from '../../../components/MoneyPage/MoneyPage';
 
-import SEO from '../../../components/SEO/SEO';
-import styles from './ThesisDataAnalysisPage.module.css';
-import { orderUrl, orderLabel } from "../../../components/OrderPush/orderLinks";
+const page = {
+  "slug": "thesis-data-analysis",
+  "title": "Thesis Data Analysis Help for Master’s and PhD",
+  "desc": "Thesis data analysis support for master’s and PhD researchers: survey, experimental and secondary data, with clear explanations. Free quote in 24 hours.",
+  "h1": "Thesis Data Analysis Help",
+  "intro": "You have collected your data and the deadline is close. Get help cleaning it, analysing it and understanding what to report.",
+  "problems": [
+    "How do I clean survey data with missing values?",
+    "How do I analyse Likert-scale responses?",
+    "My results are not significant. Is my thesis ruined?",
+    "How do I present findings against my objectives?"
+  ],
+  "gets": [
+    "Data cleaning and coding",
+    "Reliability and validity checks",
+    "Descriptive and inferential analysis tied to your objectives",
+    "Tables, charts and interpretation guidance"
+  ],
+  "faq": [
+    [
+      "What if my results are not significant?",
+      "That is a valid finding. We help you report it honestly and discuss why it may have happened."
+    ],
+    [
+      "Do you handle qualitative data?",
+      "Tell us your method and data type, and we confirm fit before quoting."
+    ],
+    [
+      "What should I send for a quote?",
+      "Objectives, questionnaire or data description, preferred software and deadline."
+    ]
+  ]
+};
 
 export default function ThesisDataAnalysisPage() {
-  return (
-    <div className={styles.container}>
-      <SEO
-        title={"Thesis Data Analysis"}
-        description={"Professional Thesis Data Analysis that strengthens your manuscript for submission, review, and publication."}
-        keywords={"Thesis Data Analysis, academic-writing, data analytics services, Scape Technologies"}
-      />
-      <section style={{ padding: '4rem 0 5rem' }}>
-        <p style={{ textTransform: 'uppercase', fontSize: '.75rem', letterSpacing: '.08em', fontWeight: 600, color: 'var(--color-text-secondary, #64748b)', marginBottom: '.5rem' }}>{"academic-writing"}</p>
-        <h1 style={{ fontSize: 'clamp(1.8rem, 4vw, 2.6rem)', marginBottom: '.5rem' }}>{"Thesis Data Analysis"}</h1>
-        <p style={{ fontSize: '1.15rem', color: 'var(--color-text-secondary, #64748b)', marginBottom: '1.5rem' }}>{"Publication-ready, every time"}</p>
-        <p style={{ maxWidth: '680px', lineHeight: 1.7, marginBottom: '2rem' }}>{"Professional Thesis Data Analysis that strengthens your manuscript for submission, review, and publication."}</p>
-        <ul style={{ display: 'grid', gap: '.6rem', maxWidth: '520px', marginBottom: '2.5rem', paddingLeft: '1.2rem' }}>
-          <li>{"Structure & Flow"}</li>
-          <li>{"Language Polishing"}</li>
-          <li>{"Formatting & Citations"}</li>
-          <li>{"Submission Readiness"}</li>
-        </ul>
-        <p>
-          <a href={orderUrl({ medium: "page-cta", content: "thesisdataanalysis-1" })} style={{ display: 'inline-block', padding: '.75rem 1.6rem', borderRadius: '2px', background: 'var(--color-text, #0a0a0a)', color: 'var(--color-bg, #fff)', textDecoration: 'none', fontWeight: 500 }}>{orderLabel()}</a>
-        </p>
-      </section>
-    </div>
-  );
+  return <MoneyPage page={page} />;
 }

@@ -1,3 +1,4 @@
+import SEO_OVERRIDES from '../../data/seoOverrides';
 import React from 'react';
 import { Helmet } from 'react-helmet-async';
 import { useLocation } from 'react-router-dom';
@@ -20,6 +21,9 @@ const SEO = ({
   const location = useLocation();
   const rawPath = path || location.pathname;
   const cleanPath = rawPath === '/' ? '/' : rawPath.replace(/\/+$/, '');
+  const [seoTitle, seoDesc] = SEO_OVERRIDES[cleanPath] || [];
+  title = seoTitle || title;
+  description = seoDesc || description;
   const url = 'https://www.scapedatasolutions.com' + cleanPath;
 
   const defaultTitle = 'Scape Technologies | AI-Powered Data Analytics & Business Intelligence';

@@ -1,31 +1,39 @@
+import MoneyPage from '../../../components/MoneyPage/MoneyPage';
 
-import SEO from '../../../components/SEO/SEO';
-import styles from './StataAssignmentHelpPage.module.css';
-import { orderUrl, orderLabel } from "../../../components/OrderPush/orderLinks";
+const page = {
+  "slug": "stata-assignment-help",
+  "title": "Stata Assignment Help: Do-Files, Regression, Panel Data",
+  "desc": "Need help with a Stata assignment? Get tutoring on do-files, errors, regression, panel data and output interpretation. Free quote in 24 hours.",
+  "h1": "Stata Assignment Help",
+  "intro": "Your do-file throws an error, or the regression runs and you cannot explain the coefficients. Get one-to-one Stata help that shows you how to solve it.",
+  "problems": [
+    "Why does my do-file return r(111) or r(198)?",
+    "Should I use fixed effects or random effects?",
+    "How do I interpret logit odds ratios and marginal effects?",
+    "How do I merge, reshape and clean my dataset?"
+  ],
+  "gets": [
+    "Commented do-file walkthrough and debugging",
+    "OLS, logit, probit, panel and time-series guidance",
+    "Diagnostics: heteroskedasticity, multicollinearity, autocorrelation",
+    "Output interpretation in plain English"
+  ],
+  "faq": [
+    [
+      "Can you help me debug my own code?",
+      "Yes. Send the do-file, the data and the error message."
+    ],
+    [
+      "Do you cover econometrics coursework concepts?",
+      "Yes, including panel models, instrumental variables and time series."
+    ],
+    [
+      "What should I send for a quote?",
+      "The task brief, your dataset, your Stata version and your deadline."
+    ]
+  ]
+};
 
 export default function StataAssignmentHelpPage() {
-  return (
-    <div className={styles.container}>
-      <SEO
-        title={"Stata Assignment Help"}
-        description={"Expert help with Stata Assignment Help, delivered fast — accurate results, clear explanations, and on-time delivery."}
-        keywords={"Stata Assignment Help, assignment-help, data analytics services, Scape Technologies"}
-      />
-      <section style={{ padding: '4rem 0 5rem' }}>
-        <p style={{ textTransform: 'uppercase', fontSize: '.75rem', letterSpacing: '.08em', fontWeight: 600, color: 'var(--color-text-secondary, #64748b)', marginBottom: '.5rem' }}>{"assignment-help"}</p>
-        <h1 style={{ fontSize: 'clamp(1.8rem, 4vw, 2.6rem)', marginBottom: '.5rem' }}>{"Stata Assignment Help"}</h1>
-        <p style={{ fontSize: '1.15rem', color: 'var(--color-text-secondary, #64748b)', marginBottom: '1.5rem' }}>{"Get it right, the first time"}</p>
-        <p style={{ maxWidth: '680px', lineHeight: 1.7, marginBottom: '2rem' }}>{"Expert help with Stata Assignment Help, delivered fast — accurate results, clear explanations, and on-time delivery."}</p>
-        <ul style={{ display: 'grid', gap: '.6rem', maxWidth: '520px', marginBottom: '2.5rem', paddingLeft: '1.2rem' }}>
-          <li>{"Concept Walkthrough"}</li>
-          <li>{"Step-by-Step Solutions"}</li>
-          <li>{"Output Interpretation"}</li>
-          <li>{"Revision Support"}</li>
-        </ul>
-        <p>
-          <a href={orderUrl({ medium: "page-cta", content: "stataassignmenthelp-1" })} style={{ display: 'inline-block', padding: '.75rem 1.6rem', borderRadius: '2px', background: 'var(--color-text, #0a0a0a)', color: 'var(--color-bg, #fff)', textDecoration: 'none', fontWeight: 500 }}>{orderLabel()}</a>
-        </p>
-      </section>
-    </div>
-  );
+  return <MoneyPage page={page} />;
 }

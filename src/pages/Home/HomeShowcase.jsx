@@ -39,9 +39,9 @@ const CARDS = [
   { img: "card-1.webp", icon: BarChart3, title: "Dashboards & BI",
     text: "Live dashboards that show revenue, costs and performance in one place.", to: "/business-intel" },
   { img: "card-2.webp", icon: Database, title: "Data Engineering",
-    text: "Pipelines and warehouses that connect your tools into one trusted source.", to: "/services" },
+    text: "Pipelines and warehouses that connect your tools into one trusted source.", to: "/services/category/data-engineering" },
   { img: "card-3.webp", icon: GraduationCap, title: "Research & Analysis",
-    text: "Statistical analysis for dissertations, journals and academic projects.", to: "/services" },
+    text: "Statistical analysis for dissertations, journals and academic projects.", to: "/services/dissertation-statistics-help" },
 ];
 
 // Rows alternate image-left / image-right automatically by index.
@@ -51,10 +51,10 @@ const ROWS = [
     bullets: ["Executive and team dashboards", "Automated weekly reports", "Alerts when numbers move"], to: "/business-intel" },
   { img: "row-2.webp", kicker: "Data Engineering", title: "Data you can trust, every morning",
     text: "Reliable pipelines clean, join and refresh your data so every report starts from the same source.",
-    bullets: ["Warehouse design and setup", "Scheduled, monitored pipelines", "Quality checks on every load"], to: "/services" },
+    bullets: ["Warehouse design and setup", "Scheduled, monitored pipelines", "Quality checks on every load"], to: "/services/category/data-engineering" },
   { img: "row-3.webp", kicker: "Research & Analysis", title: "Rigorous analysis for research work",
     text: "Statistical support for students and institutions, with methods explained and results you can defend.",
-    bullets: ["Study design and methodology", "SPSS, R and Python analysis", "Clear write-up of findings"], to: "/services" },
+    bullets: ["Study design and methodology", "SPSS, R and Python analysis", "Clear write-up of findings"], to: "/services/dissertation-statistics-help" },
 ];
 
 const STATS = [

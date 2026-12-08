@@ -1,6 +1,26 @@
 {
   "redirects": [
     {
+      "source": "/resources/why-surveys-fail-what-factor-analysis-actually-reveals",
+      "destination": "/resources/why-surveys-fail-factor-analysis",
+      "permanent": true
+    },
+    {
+      "source": "/resources/naive-bayes-and-decision-trees-for-financial-classification-explained-without-the-math",
+      "destination": "/resources/naive-bayes-decision-trees-financial-classification",
+      "permanent": true
+    },
+    {
+      "source": "/resources/logistic-regression-and-softmax-classification-explained-without-the-math",
+      "destination": "/resources/logistic-regression-softmax-classification",
+      "permanent": true
+    },
+    {
+      "source": "/resources/how-many-participants-regression-chapter",
+      "destination": "/resources/how-many-participants-do-you-actually-need-for-your-regression-chapter",
+      "permanent": true
+    },
+    {
       "source": "/(.*)",
       "has": [
         {

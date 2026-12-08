@@ -197,7 +197,7 @@ if (existsSync(QUARTO_ARTICLES_DIR)) {
 { const uniq = [...new Set(ROUTES)]; ROUTES.length = 0; ROUTES.push(...uniq); }
 
 // ─── Exclude duplicate routes (301-redirected in vercel.json) ───
-const EXCLUDED_ROUTES = new Set(["/services/demand-forecasting-inventory-planning","/services/pricing-analytics-optimization","/services/research-methodology-support","/services/statistical-analysis-consulting"]);
+const EXCLUDED_ROUTES = new Set(["/resources/how-many-participants-regression-chapter","/resources/logistic-regression-and-softmax-classification-explained-without-the-math","/resources/naive-bayes-and-decision-trees-for-financial-classification-explained-without-the-math","/resources/why-surveys-fail-what-factor-analysis-actually-reveals","/services/demand-forecasting-inventory-planning","/services/pricing-analytics-optimization","/services/research-methodology-support","/services/statistical-analysis-consulting"]);
 for (let i = ROUTES.length - 1; i >= 0; i--) {
   if (EXCLUDED_ROUTES.has(ROUTES[i])) ROUTES.splice(i, 1);
 }

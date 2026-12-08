@@ -1,31 +1,29 @@
+import MoneyPage from '../../../components/MoneyPage/MoneyPage';
 
-import SEO from '../../../components/SEO/SEO';
-import styles from './DataMiningAssignmentHelpPage.module.css';
-import { orderUrl, orderLabel } from "../../../components/OrderPush/orderLinks";
+const page = {
+  "slug": "data-mining-assignment-help",
+  "h1": "Data Mining Assignment Help",
+  "title": "Data Mining Assignment Help: Classification and Clustering",
+  "desc": "Understand your data mining task, from preparation to evaluation. Free quote in 24 hours.",
+  "intro": "Understand your data mining task, from preparation to evaluation.",
+  "problems": [
+    "Which algorithm fits?",
+    "How many clusters?",
+    "How do I handle imbalanced classes?"
+  ],
+  "gets": [
+    "Preprocessing guidance",
+    "Model comparison",
+    "Evaluation explained"
+  ],
+  "faq": [
+    [
+      "What should I send for a data mining assignment help quote?",
+      "Your brief, any files or data you have, and your deadline."
+    ]
+  ]
+};
 
 export default function DataMiningAssignmentHelpPage() {
-  return (
-    <div className={styles.container}>
-      <SEO
-        title={"Data Mining Assignment Help"}
-        description={"Expert help with Data Mining Assignment Help, delivered fast — accurate results, clear explanations, and on-time delivery."}
-        keywords={"Data Mining Assignment Help, assignment-help, data analytics services, Scape Technologies"}
-      />
-      <section style={{ padding: '4rem 0 5rem' }}>
-        <p style={{ textTransform: 'uppercase', fontSize: '.75rem', letterSpacing: '.08em', fontWeight: 600, color: 'var(--color-text-secondary, #64748b)', marginBottom: '.5rem' }}>{"assignment-help"}</p>
-        <h1 style={{ fontSize: 'clamp(1.8rem, 4vw, 2.6rem)', marginBottom: '.5rem' }}>{"Data Mining Assignment Help"}</h1>
-        <p style={{ fontSize: '1.15rem', color: 'var(--color-text-secondary, #64748b)', marginBottom: '1.5rem' }}>{"Get it right, the first time"}</p>
-        <p style={{ maxWidth: '680px', lineHeight: 1.7, marginBottom: '2rem' }}>{"Expert help with Data Mining Assignment Help, delivered fast — accurate results, clear explanations, and on-time delivery."}</p>
-        <ul style={{ display: 'grid', gap: '.6rem', maxWidth: '520px', marginBottom: '2.5rem', paddingLeft: '1.2rem' }}>
-          <li>{"Concept Walkthrough"}</li>
-          <li>{"Step-by-Step Solutions"}</li>
-          <li>{"Output Interpretation"}</li>
-          <li>{"Revision Support"}</li>
-        </ul>
-        <p>
-          <a href={orderUrl({ medium: "page-cta", content: "dataminingassignmenthelp-1" })} style={{ display: 'inline-block', padding: '.75rem 1.6rem', borderRadius: '2px', background: 'var(--color-text, #0a0a0a)', color: 'var(--color-bg, #fff)', textDecoration: 'none', fontWeight: 500 }}>{orderLabel()}</a>
-        </p>
-      </section>
-    </div>
-  );
+  return <MoneyPage page={page} />;
 }

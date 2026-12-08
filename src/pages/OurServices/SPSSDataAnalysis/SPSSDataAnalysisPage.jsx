@@ -42,12 +42,12 @@ const SPSSDataAnalysisPage = () => {
   return (
     <PageLayout>
     <SEO
-      title="SPSS Data Analysis | Scape Technologies"
-      description="Expert, accurate SPSS data analysis, from descriptive statistics to complex inferential tests and predictive modeling."
+      title="SPSS Data Analysis Help & Output Interpretation | Scape Technologies"
+      description="Need help with SPSS? Get support choosing tests, running the analysis and interpreting output in APA style. Free quote in 24 hours."
       path="/services/spss-data-analysis"
       schema={buildServiceSchema({
         name: "SPSS Data Analysis",
-        description: "Expert, accurate SPSS data analysis, from descriptive statistics to complex inferential tests and predictive modeling.",
+        description: "Need help with SPSS? Get support choosing tests, running the analysis and interpreting output in APA style. Free quote in 24 hours.",
         path: "/services/spss-data-analysis",
       })}
     />

@@ -1,31 +1,39 @@
+import MoneyPage from '../../../components/MoneyPage/MoneyPage';
 
-import SEO from '../../../components/SEO/SEO';
-import styles from './PLSSEMAnalysisPage.module.css';
-import { orderUrl, orderLabel } from "../../../components/OrderPush/orderLinks";
+const page = {
+  "slug": "pls-sem-analysis",
+  "title": "PLS-SEM Analysis Help with SmartPLS",
+  "desc": "SmartPLS help for dissertations and papers: measurement model, HTMT, bootstrapping, mediation and moderation. Free quote in 24 hours.",
+  "h1": "PLS-SEM Analysis Help (SmartPLS)",
+  "intro": "Low loadings, an HTMT value over the threshold, or a reviewer asking why you chose PLS-SEM. Get the model assessed properly and learn how to report it.",
+  "problems": [
+    "Should I delete indicators with low outer loadings?",
+    "My AVE or HTMT fails. What now?",
+    "How do I test mediation and moderation in SmartPLS?",
+    "Should I use PLS-SEM or CB-SEM?"
+  ],
+  "gets": [
+    "Measurement model: loadings, reliability, AVE, HTMT",
+    "Structural model: VIF, path coefficients, R², f²",
+    "Bootstrapping, mediation and moderation",
+    "Reporting tables and an explanation of each decision"
+  ],
+  "faq": [
+    [
+      "Can you review a model I already built?",
+      "Yes. Send the SmartPLS project, data and conceptual framework."
+    ],
+    [
+      "Will you help justify the method?",
+      "Yes. We match the justification to your research aim, model and data."
+    ],
+    [
+      "What should I send for a quote?",
+      "Your framework diagram, questionnaire, sample size and deadline."
+    ]
+  ]
+};
 
 export default function PLSSEMAnalysisPage() {
-  return (
-    <div className={styles.container}>
-      <SEO
-        title={"PLS-SEM Analysis"}
-        description={"Rigorous PLS-SEM Analysis support, from design through interpretation, for dissertations and peer-reviewed research."}
-        keywords={"PLS-SEM Analysis, research-methods, data analytics services, Scape Technologies"}
-      />
-      <section style={{ padding: '4rem 0 5rem' }}>
-        <p style={{ textTransform: 'uppercase', fontSize: '.75rem', letterSpacing: '.08em', fontWeight: 600, color: 'var(--color-text-secondary, #64748b)', marginBottom: '.5rem' }}>{"research-methods"}</p>
-        <h1 style={{ fontSize: 'clamp(1.8rem, 4vw, 2.6rem)', marginBottom: '.5rem' }}>{"PLS-SEM Analysis"}</h1>
-        <p style={{ fontSize: '1.15rem', color: 'var(--color-text-secondary, #64748b)', marginBottom: '1.5rem' }}>{"Rigor you can defend"}</p>
-        <p style={{ maxWidth: '680px', lineHeight: 1.7, marginBottom: '2rem' }}>{"Rigorous PLS-SEM Analysis support, from design through interpretation, for dissertations and peer-reviewed research."}</p>
-        <ul style={{ display: 'grid', gap: '.6rem', maxWidth: '520px', marginBottom: '2.5rem', paddingLeft: '1.2rem' }}>
-          <li>{"Method Selection"}</li>
-          <li>{"Model Specification"}</li>
-          <li>{"Assumption Testing"}</li>
-          <li>{"Results Interpretation"}</li>
-        </ul>
-        <p>
-          <a href={orderUrl({ medium: "page-cta", content: "plssemanalysis-1" })} style={{ display: 'inline-block', padding: '.75rem 1.6rem', borderRadius: '2px', background: 'var(--color-text, #0a0a0a)', color: 'var(--color-bg, #fff)', textDecoration: 'none', fontWeight: 500 }}>{orderLabel()}</a>
-        </p>
-      </section>
-    </div>
-  );
+  return <MoneyPage page={page} />;
 }

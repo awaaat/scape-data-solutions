@@ -1,31 +1,40 @@
+import MoneyPage from '../../../components/MoneyPage/MoneyPage';
 
-import SEO from '../../../components/SEO/SEO';
-import styles from './DissertationStatisticsHelpPage.module.css';
-import { orderUrl, orderLabel } from "../../../components/OrderPush/orderLinks";
+const page = {
+  "slug": "dissertation-statistics-help",
+  "title": "Dissertation Statistics Help: Hire a Statistician",
+  "desc": "Stuck on dissertation statistics? A statistician helps you choose tests, run the analysis and understand the results. Free quote in 24 hours.",
+  "h1": "Dissertation Statistics Help",
+  "intro": "Your committee wants the statistics fixed, or you have data and no idea which test to run. Work with a statistician who explains each decision, so you can defend it.",
+  "problems": [
+    "Which statistical test should I use for my research questions?",
+    "My committee rejected my analysis. What went wrong?",
+    "How do I justify my sample size with a power analysis?",
+    "What do these results actually mean?"
+  ],
+  "gets": [
+    "Analysis plan matched to each research question and hypothesis",
+    "Power and sample size calculation",
+    "Data screening and assumption checks",
+    "Output, APA tables and a plain-English explanation",
+    "Preparation for defense questions"
+  ],
+  "faq": [
+    [
+      "Can you work from my committee’s comments?",
+      "Yes. Send the comments, your proposal and your data. We go through each point with you."
+    ],
+    [
+      "Which software do you use?",
+      "SPSS, Stata, R and SmartPLS. Tell us what your program requires."
+    ],
+    [
+      "What should I send for a quote?",
+      "Research questions, a description of your data, your deadline and any supervisor feedback."
+    ]
+  ]
+};
 
 export default function DissertationStatisticsHelpPage() {
-  return (
-    <div className={styles.container}>
-      <SEO
-        title={"Dissertation Statistics Help"}
-        description={"Expert help with Dissertation Statistics Help, delivered fast — accurate results, clear explanations, and on-time delivery."}
-        keywords={"Dissertation Statistics Help, assignment-help, data analytics services, Scape Technologies"}
-      />
-      <section style={{ padding: '4rem 0 5rem' }}>
-        <p style={{ textTransform: 'uppercase', fontSize: '.75rem', letterSpacing: '.08em', fontWeight: 600, color: 'var(--color-text-secondary, #64748b)', marginBottom: '.5rem' }}>{"assignment-help"}</p>
-        <h1 style={{ fontSize: 'clamp(1.8rem, 4vw, 2.6rem)', marginBottom: '.5rem' }}>{"Dissertation Statistics Help"}</h1>
-        <p style={{ fontSize: '1.15rem', color: 'var(--color-text-secondary, #64748b)', marginBottom: '1.5rem' }}>{"Get it right, the first time"}</p>
-        <p style={{ maxWidth: '680px', lineHeight: 1.7, marginBottom: '2rem' }}>{"Expert help with Dissertation Statistics Help, delivered fast — accurate results, clear explanations, and on-time delivery."}</p>
-        <ul style={{ display: 'grid', gap: '.6rem', maxWidth: '520px', marginBottom: '2.5rem', paddingLeft: '1.2rem' }}>
-          <li>{"Concept Walkthrough"}</li>
-          <li>{"Step-by-Step Solutions"}</li>
-          <li>{"Output Interpretation"}</li>
-          <li>{"Revision Support"}</li>
-        </ul>
-        <p>
-          <a href={orderUrl({ medium: "page-cta", content: "dissertationstatisticshelp-1" })} style={{ display: 'inline-block', padding: '.75rem 1.6rem', borderRadius: '2px', background: 'var(--color-text, #0a0a0a)', color: 'var(--color-bg, #fff)', textDecoration: 'none', fontWeight: 500 }}>{orderLabel()}</a>
-        </p>
-      </section>
-    </div>
-  );
+  return <MoneyPage page={page} />;
 }

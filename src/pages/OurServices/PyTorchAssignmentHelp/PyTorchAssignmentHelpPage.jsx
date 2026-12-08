@@ -1,31 +1,29 @@
+import MoneyPage from '../../../components/MoneyPage/MoneyPage';
 
-import SEO from '../../../components/SEO/SEO';
-import styles from './PyTorchAssignmentHelpPage.module.css';
-import { orderUrl, orderLabel } from "../../../components/OrderPush/orderLinks";
+const page = {
+  "slug": "pytorch-assignment-help",
+  "h1": "PyTorch Assignment Help",
+  "title": "PyTorch Assignment Help: Tensors and Training Loops",
+  "desc": "Debug your PyTorch model and training loop. Free quote in 24 hours.",
+  "intro": "Debug your PyTorch model and training loop.",
+  "problems": [
+    "Why do tensor shapes mismatch?",
+    "Why is loss not falling?",
+    "Why am I out of GPU memory?"
+  ],
+  "gets": [
+    "Error debugging",
+    "Training loop review",
+    "Evaluation guidance"
+  ],
+  "faq": [
+    [
+      "What should I send for a pytorch assignment help quote?",
+      "Your brief, any files or data you have, and your deadline."
+    ]
+  ]
+};
 
 export default function PyTorchAssignmentHelpPage() {
-  return (
-    <div className={styles.container}>
-      <SEO
-        title={"PyTorch Assignment Help"}
-        description={"Expert help with PyTorch Assignment Help, delivered fast — accurate results, clear explanations, and on-time delivery."}
-        keywords={"PyTorch Assignment Help, assignment-help, data analytics services, Scape Technologies"}
-      />
-      <section style={{ padding: '4rem 0 5rem' }}>
-        <p style={{ textTransform: 'uppercase', fontSize: '.75rem', letterSpacing: '.08em', fontWeight: 600, color: 'var(--color-text-secondary, #64748b)', marginBottom: '.5rem' }}>{"assignment-help"}</p>
-        <h1 style={{ fontSize: 'clamp(1.8rem, 4vw, 2.6rem)', marginBottom: '.5rem' }}>{"PyTorch Assignment Help"}</h1>
-        <p style={{ fontSize: '1.15rem', color: 'var(--color-text-secondary, #64748b)', marginBottom: '1.5rem' }}>{"Get it right, the first time"}</p>
-        <p style={{ maxWidth: '680px', lineHeight: 1.7, marginBottom: '2rem' }}>{"Expert help with PyTorch Assignment Help, delivered fast — accurate results, clear explanations, and on-time delivery."}</p>
-        <ul style={{ display: 'grid', gap: '.6rem', maxWidth: '520px', marginBottom: '2.5rem', paddingLeft: '1.2rem' }}>
-          <li>{"Concept Walkthrough"}</li>
-          <li>{"Step-by-Step Solutions"}</li>
-          <li>{"Output Interpretation"}</li>
-          <li>{"Revision Support"}</li>
-        </ul>
-        <p>
-          <a href={orderUrl({ medium: "page-cta", content: "pytorchassignmenthelp-1" })} style={{ display: 'inline-block', padding: '.75rem 1.6rem', borderRadius: '2px', background: 'var(--color-text, #0a0a0a)', color: 'var(--color-bg, #fff)', textDecoration: 'none', fontWeight: 500 }}>{orderLabel()}</a>
-        </p>
-      </section>
-    </div>
-  );
+  return <MoneyPage page={page} />;
 }

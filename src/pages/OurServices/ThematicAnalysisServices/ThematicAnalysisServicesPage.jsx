@@ -1,31 +1,29 @@
+import MoneyPage from '../../../components/MoneyPage/MoneyPage';
 
-import SEO from '../../../components/SEO/SEO';
-import styles from './ThematicAnalysisServicesPage.module.css';
-import { orderUrl, orderLabel } from "../../../components/OrderPush/orderLinks";
+const page = {
+  "slug": "thematic-analysis-services",
+  "h1": "Thematic Analysis Help",
+  "title": "Thematic Analysis Help: Codes to Themes",
+  "desc": "Develop themes that go beyond topic summaries. Free quote in 24 hours.",
+  "intro": "Develop themes that go beyond topic summaries.",
+  "problems": [
+    "Inductive or deductive?",
+    "Are these themes or topics?",
+    "How do I use quotes?"
+  ],
+  "gets": [
+    "Coding feedback",
+    "Theme development",
+    "Write-up guidance"
+  ],
+  "faq": [
+    [
+      "What should I send for a thematic analysis help quote?",
+      "Your brief, any files or data you have, and your deadline."
+    ]
+  ]
+};
 
 export default function ThematicAnalysisServicesPage() {
-  return (
-    <div className={styles.container}>
-      <SEO
-        title={"Thematic Analysis Services"}
-        description={"Rigorous Thematic Analysis Services support, from design through interpretation, for dissertations and peer-reviewed research."}
-        keywords={"Thematic Analysis Services, research-methods, data analytics services, Scape Technologies"}
-      />
-      <section style={{ padding: '4rem 0 5rem' }}>
-        <p style={{ textTransform: 'uppercase', fontSize: '.75rem', letterSpacing: '.08em', fontWeight: 600, color: 'var(--color-text-secondary, #64748b)', marginBottom: '.5rem' }}>{"research-methods"}</p>
-        <h1 style={{ fontSize: 'clamp(1.8rem, 4vw, 2.6rem)', marginBottom: '.5rem' }}>{"Thematic Analysis Services"}</h1>
-        <p style={{ fontSize: '1.15rem', color: 'var(--color-text-secondary, #64748b)', marginBottom: '1.5rem' }}>{"Rigor you can defend"}</p>
-        <p style={{ maxWidth: '680px', lineHeight: 1.7, marginBottom: '2rem' }}>{"Rigorous Thematic Analysis Services support, from design through interpretation, for dissertations and peer-reviewed research."}</p>
-        <ul style={{ display: 'grid', gap: '.6rem', maxWidth: '520px', marginBottom: '2.5rem', paddingLeft: '1.2rem' }}>
-          <li>{"Method Selection"}</li>
-          <li>{"Model Specification"}</li>
-          <li>{"Assumption Testing"}</li>
-          <li>{"Results Interpretation"}</li>
-        </ul>
-        <p>
-          <a href={orderUrl({ medium: "page-cta", content: "thematicanalysisservices-1" })} style={{ display: 'inline-block', padding: '.75rem 1.6rem', borderRadius: '2px', background: 'var(--color-text, #0a0a0a)', color: 'var(--color-bg, #fff)', textDecoration: 'none', fontWeight: 500 }}>{orderLabel()}</a>
-        </p>
-      </section>
-    </div>
-  );
+  return <MoneyPage page={page} />;
 }

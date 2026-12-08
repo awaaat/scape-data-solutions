@@ -1,31 +1,29 @@
+import MoneyPage from '../../../components/MoneyPage/MoneyPage';
 
-import SEO from '../../../components/SEO/SEO';
-import styles from './ResearchProposalHelpPage.module.css';
-import { orderUrl, orderLabel } from "../../../components/OrderPush/orderLinks";
+const page = {
+  "slug": "research-proposal-help",
+  "h1": "Research Proposal Help",
+  "title": "Research Proposal Help: Questions and Methods",
+  "desc": "Strengthen the proposal you are drafting. Free quote in 24 hours.",
+  "intro": "Strengthen the proposal you are drafting.",
+  "problems": [
+    "Is my question researchable?",
+    "Is the method justified?",
+    "Is the timeline realistic?"
+  ],
+  "gets": [
+    "Question refinement",
+    "Method feedback",
+    "Structure review"
+  ],
+  "faq": [
+    [
+      "What should I send for a research proposal help quote?",
+      "Your brief, any files or data you have, and your deadline."
+    ]
+  ]
+};
 
 export default function ResearchProposalHelpPage() {
-  return (
-    <div className={styles.container}>
-      <SEO
-        title={"Research Proposal Help"}
-        description={"Professional Research Proposal Help that strengthens your manuscript for submission, review, and publication."}
-        keywords={"Research Proposal Help, academic-writing, data analytics services, Scape Technologies"}
-      />
-      <section style={{ padding: '4rem 0 5rem' }}>
-        <p style={{ textTransform: 'uppercase', fontSize: '.75rem', letterSpacing: '.08em', fontWeight: 600, color: 'var(--color-text-secondary, #64748b)', marginBottom: '.5rem' }}>{"academic-writing"}</p>
-        <h1 style={{ fontSize: 'clamp(1.8rem, 4vw, 2.6rem)', marginBottom: '.5rem' }}>{"Research Proposal Help"}</h1>
-        <p style={{ fontSize: '1.15rem', color: 'var(--color-text-secondary, #64748b)', marginBottom: '1.5rem' }}>{"Publication-ready, every time"}</p>
-        <p style={{ maxWidth: '680px', lineHeight: 1.7, marginBottom: '2rem' }}>{"Professional Research Proposal Help that strengthens your manuscript for submission, review, and publication."}</p>
-        <ul style={{ display: 'grid', gap: '.6rem', maxWidth: '520px', marginBottom: '2.5rem', paddingLeft: '1.2rem' }}>
-          <li>{"Structure & Flow"}</li>
-          <li>{"Language Polishing"}</li>
-          <li>{"Formatting & Citations"}</li>
-          <li>{"Submission Readiness"}</li>
-        </ul>
-        <p>
-          <a href={orderUrl({ medium: "page-cta", content: "researchproposalhelp-1" })} style={{ display: 'inline-block', padding: '.75rem 1.6rem', borderRadius: '2px', background: 'var(--color-text, #0a0a0a)', color: 'var(--color-bg, #fff)', textDecoration: 'none', fontWeight: 500 }}>{orderLabel()}</a>
-        </p>
-      </section>
-    </div>
-  );
+  return <MoneyPage page={page} />;
 }

@@ -463,7 +463,6 @@ const CreditRiskScoringPage = () => {
   return (
     <PageLayout>
       <Helmet>
-        <title>Credit Risk Scoring | Scape Technologies</title>
         <meta name="description" content="AI-powered credit risk scoring with real-time analytics and predictive modeling." />
       </Helmet>
 
