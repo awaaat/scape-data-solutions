@@ -146,11 +146,11 @@ const InventoryDemandForecastingPage = () => {
     <SEO
       title="Demand Forecasting & Inventory Planning | Scape Technologies"
       description="AI-powered demand forecasting and inventory planning that reduces stockouts and lowers carrying costs."
-      path="/services/demand-forecasting-inventory-planning"
+      path="/services/demand-forecasting"
       schema={buildServiceSchema({
         name: "Demand Forecasting & Inventory Planning",
         description: "AI-powered demand forecasting and inventory planning that reduces stockouts and lowers carrying costs.",
-        path: "/services/demand-forecasting-inventory-planning",
+        path: "/services/demand-forecasting",
       })}
     />
 

@@ -4,13 +4,13 @@
 // admin + client emails with an SCP-XXXXXX reference. Every step is tailored to the service being ordered:
 // its own deliverables, its category's data sources, and an academic or business flow.
 import { useEffect, useMemo, useRef, useState } from "react";
-import { Link, useSearchParams } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { ArrowLeft, ArrowRight, Check, Clock, Lock, Mail, Paperclip, ShieldCheck, X } from "lucide-react";
 import SEO from "../../components/SEO/SEO";
 import Navbar from "../../components/Navbar/Navbar";
 import Footer from "../../components/Footer/Footer";
 import { SERVICE_CARDS, categories } from "../../data/servicesData";
-import { nameFromSlug, isAcademicPath } from "../../components/OrderPush/orderLinks";
+import { nameFromSlug, isAcademicPath, orderParams } from "../../components/OrderPush/orderLinks";
 import {
   getCatalog, getOrder, startOrder, saveOrder, submitOrder, uploadOrderFile, deleteOrderFile,
   loadToken, saveToken, clearToken, attribution,
@@ -127,7 +127,8 @@ function Chips({ options, value, multi, onChange, label }) {
 }
 
 export default function OrderPage() {
-  const [params] = useSearchParams();
+  const orderLoc = useLocation();
+  const params = useMemo(() => orderParams(orderLoc.search, orderLoc.hash), [orderLoc.search, orderLoc.hash]);
   const cards = useMemo(() => SERVICE_CARDS.filter((c) => c.href).map((c) => ({
     slug: slugOf(c.href), name: decode(c.title), desc: decode(c.description || ""), cat: c.category,
     items: (c.items || []).map(decode),

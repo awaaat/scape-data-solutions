@@ -501,7 +501,7 @@ const BrandHealthReputationMonitoringPage = () => {
                 <p key={idx}>{para}</p>
               ))}
               <div className={styles.emotionCTA}>
-                <Link to="/resources/brand-tracking-research" className={styles.emotionLink}>
+                <Link to="/resources" className={styles.emotionLink}>
                   Read More <ChevronRight size={16} />
                 </Link>
               </div>
@@ -660,7 +660,7 @@ const BrandHealthReputationMonitoringPage = () => {
                   <li>Track sentiment recovery after corrective actions.</li>
                 </ul>
                 <p><strong>Results:</strong> Within 30 days, sentiment returned to pre‑crisis levels, and the brand's NPS actually increased by 6 points.</p>
-                <Link to="/case-studies/brand-monitoring" className={styles.caseStudyLink}>Read Full Case Study →</Link>
+                <Link to="/portfolio" className={styles.caseStudyLink}>Read Full Case Study →</Link>
               </div>
               <div className={styles.caseStudyStats}>
                 <div><span>+36 pts</span><span>Sentiment recovery</span></div>
@@ -770,12 +770,12 @@ const BrandHealthReputationMonitoringPage = () => {
           <div className={styles.container}>
             <h2 className={styles.sectionTitle}>Explore Our Other Services</h2>
             <div className={styles.relatedGrid}>
-              <Link to="/services/social-media-analytics" className={styles.relatedLink}>Social Media Analytics</Link>
-              <Link to="/services/customer-experience-analytics" className={styles.relatedLink}>Customer Experience Analytics</Link>
-              <Link to="/services/competitive-intelligence" className={styles.relatedLink}>Competitive Intelligence</Link>
+              <Link to="/services/market-sentiment-analysis" className={styles.relatedLink}>Social Media Analytics</Link>
+              <Link to="/services/customer-journey-analytics" className={styles.relatedLink}>Customer Experience Analytics</Link>
+              <Link to="/services/market-sentiment-analysis" className={styles.relatedLink}>Competitive Intelligence</Link>
               <Link to="/services/predictive-analytics" className={styles.relatedLink}>Predictive Analytics</Link>
-              <Link to="/services/brand-tracking" className={styles.relatedLink}>Brand Tracking</Link>
-              <Link to="/services/marketing-analytics" className={styles.relatedLink}>Marketing Analytics</Link>
+              <Link to="/services/brand-health-reputation-monitoring" className={styles.relatedLink}>Brand Tracking</Link>
+              <Link to="/services/marketing-mix-modeling" className={styles.relatedLink}>Marketing Analytics</Link>
             </div>
           </div>
         </section>

@@ -27,7 +27,7 @@ import Navbar from "../../components/Navbar/Navbar";
 import Footer from "../../components/Footer/Footer";
 import SEO from "../../components/SEO/SEO";
 import industryLandingPages from "../../data/industryLandingPages";
-import { getArticlesBySlugs } from "../../services/articles";
+import quartoArticlesIndex from "../../data/quartoArticlesIndex";
 import styles from "./IndustryLandingPage.module.css";
 import { orderUrl, orderLabel } from "../../components/OrderPush/orderLinks";
 
@@ -60,13 +60,7 @@ const IndustryLandingPage = ({ dataKey }) => {
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: "instant" });
-    if (data?.relatedArticleSlugs?.length) {
-      getArticlesBySlugs(data.relatedArticleSlugs)
-        .then(setRelatedArticles)
-        .catch((err) => console.error("Failed to load related articles:", err));
-    } else {
-      setRelatedArticles([]);
-    }
+    setRelatedArticles((data?.relatedArticleSlugs || []).map((s) => quartoArticlesIndex[s]).filter(Boolean));
   }, [dataKey, data]);
 
   if (!data) {

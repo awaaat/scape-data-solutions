@@ -145,11 +145,11 @@ const PricingAnalyticsPage = () => {
     <SEO
       title="Pricing Analytics & Optimization | Scape Technologies"
       description="AI-powered pricing analytics that analyze price elasticity and optimize pricing strategies in real time."
-      path="/services/pricing-analytics-optimization"
+      path="/services/pricing-optimization"
       schema={buildServiceSchema({
         name: "Pricing Analytics & Optimization",
         description: "AI-powered pricing analytics that analyze price elasticity and optimize pricing strategies in real time.",
-        path: "/services/pricing-analytics-optimization",
+        path: "/services/pricing-optimization",
       })}
     />
 

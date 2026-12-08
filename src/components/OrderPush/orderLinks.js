@@ -5,6 +5,13 @@
 // set this to its full URL (it receives ?service=<slug>&service_name=<name>).
 export const ORDER_BASE = "/order";
 
+// SEO: order data goes in the URL fragment. Old ?query links are still read.
+export function orderParams(search = "", hash = "") {
+  const p = new URLSearchParams(search || "");
+  new URLSearchParams(String(hash || "").replace(/^#/, "")).forEach((v, k) => { if (!p.has(k)) p.set(k, v); });
+  return p;
+}
+
 // Words that need special casing when a slug is turned into a readable name.
 const WORDS = { ai: "AI", bi: "BI", spss: "SPSS", hr: "HR", sem: "SEM", amos: "AMOS", etl: "ETL", llm: "LLM", mlops: "MLOps",
   eviews: "EViews", jasp: "JASP", matlab: "MATLAB", odk: "ODK", "kp-is": "KPIs", kpis: "KPIs", fp: "FP", cv: "CV", ml: "ML",
@@ -57,7 +64,7 @@ export function orderUrl({ service, serviceName, medium = "site", content, urgen
   const path = typeof window !== "undefined" ? window.location.pathname : "/";
   p.set("utm_campaign", path.replace(/^\/|\/$/g, "").replace(/\//g, "-") || "home");
   if (content) p.set("utm_content", content);
-  return `${ORDER_BASE}?${p.toString()}`;
+  return `${ORDER_BASE}${ORDER_BASE.startsWith("/") ? "#" : "?"}${p.toString()}`;
 }
 
 const ACADEMIC = /(thesis|dissert|chapter|spss|academic|research|survey|cronbach|amos|sem|statist|student|assignment|proofread|editing|formatting|conference|manuscript|resources|regression|big-data|likert|factor|writing|learning|curriculum|journal|econometric|eviews|jasp|jamovi|matlab|graphpad|grounded|content-analysis|experimental)/i;

@@ -123,6 +123,7 @@ export const clearToken = () => { try { localStorage.removeItem(TOKEN_KEY); } ca
 export function attribution() {
   if (typeof window === "undefined") return {};
   const p = new URLSearchParams(window.location.search);
+  new URLSearchParams((window.location.hash || "").replace(/^#/, "")).forEach((v, k) => { if (!p.has(k)) p.set(k, v); });
   const utm = {};
   ["utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content"].forEach((k) => {
     if (p.get(k)) utm[k] = p.get(k).slice(0, 200);

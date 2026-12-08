@@ -1,12 +1,11 @@
 import { useEffect, useState, useRef, useCallback } from "react";
-import { Link, useNavigate, useParams } from "react-router-dom";
+import { Link, useParams } from "react-router-dom";
 import { motion } from "framer-motion";
 import { PortableText } from "@portabletext/react";
 import { ArrowRight, ArrowLeft, List, Link2, Check, Gift, MessageCircle, Copy } from "lucide-react";
 import Navbar from "../../components/Navbar/Navbar";
 import Footer from "../../components/Footer/Footer";
 import SEO from "../../components/SEO/SEO";
-import { getArticleBySlug, getAllArticles } from "../../services/articles";
 import quartoArticlesIndex from "../../data/quartoArticlesIndex";
 import styles from "./ArticlePage.module.css";
 import { orderUrl, orderLabel } from "../../components/OrderPush/orderLinks";
@@ -145,9 +144,8 @@ const portableTextComponents = (headingsRef) => ({
   },
 });
 
-const ArticlePage = () => {
+const ArticlePageInner = ({ onMissing }) => {
   const { slug } = useParams();
-  const navigate = useNavigate();
 
   const quartoArticle = quartoArticlesIndex[slug];
 
@@ -174,21 +172,8 @@ const ArticlePage = () => {
       return;
     }
 
-    setLoading(true);
-    getArticleBySlug(slug)
-      .then((data) => {
-        if (!data) {
-          navigate("/resources", { replace: true });
-          return;
-        }
-        setArticle(data);
-      })
-      .catch((err) => {
-        console.error("Failed to load article:", err);
-        navigate("/resources", { replace: true });
-      })
-      .finally(() => setLoading(false));
-  }, [slug, navigate, quartoArticle]);
+    onMissing();
+  }, [slug, onMissing, quartoArticle]);
 
   // ─── Build TOC for PortableText (Sanity) articles ───────────────
   useEffect(() => {
@@ -281,31 +266,11 @@ const ArticlePage = () => {
   // ─── Related resources (same category, excluding current) ───────
   useEffect(() => {
     if (!article) return;
-    let cancelled = false;
-
-    const quartoList = Object.values(quartoArticlesIndex || {});
-
-    getAllArticles()
-      .then((sanityList) => {
-        if (cancelled) return;
-        const all = [...(sanityList || []), ...quartoList];
-        const filtered = all
-          .filter(
-            (a) =>
-              a?.slug?.current &&
-              a.slug.current !== article.slug?.current &&
-              a.category === article.category
-          )
-          .slice(0, 2);
-        setRelated(filtered);
-      })
-      .catch((err) => {
-        console.error("Failed to load related articles:", err);
-      });
-
-    return () => {
-      cancelled = true;
-    };
+    setRelated(
+      Object.values(quartoArticlesIndex)
+        .filter((a) => a.slug.current !== article.slug?.current && a.category === article.category)
+        .slice(0, 2)
+    );
   }, [article]);
 
   const handleCopyLink = useCallback(() => {
@@ -563,6 +528,16 @@ const ArticlePage = () => {
       <Footer />
     </div>
   );
+};
+
+import NotFoundPage from "../NotFound/NotFoundPage";
+
+const ArticlePage = () => {
+  const { slug } = useParams();
+  const [missingSlug, setMissingSlug] = useState(null);
+  const onMissing = useCallback(() => setMissingSlug(slug), [slug]);
+  if (missingSlug === slug) return <NotFoundPage />;
+  return <ArticlePageInner key={slug} onMissing={onMissing} />;
 };
 
 export default ArticlePage;

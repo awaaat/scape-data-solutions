@@ -23,11 +23,11 @@ const FOOTER_SERVICES = [
 // ── Curated resources subset for the footer ─────────────────────────
 const FOOTER_RESOURCES = [
   { label: "All Resources",           href: "/resources" },
-  { label: "Business Analytics",      href: "/resources?category=business" },
-  { label: "Finance Analytics",       href: "/resources?category=finance" },
-  { label: "Healthcare Analytics",    href: "/resources?category=healthcare" },
-  { label: "Retail Analytics",        href: "/resources?category=retail" },
-  { label: "Manufacturing Analytics", href: "/resources?category=manufacturing" },
+  { label: "Business Analytics",      href: "/resources#category=business" },
+  { label: "Finance Analytics",       href: "/resources#category=finance" },
+  { label: "Healthcare Analytics",    href: "/resources#category=healthcare" },
+  { label: "Retail Analytics",        href: "/resources#category=retail" },
+  { label: "Manufacturing Analytics", href: "/resources#category=manufacturing" },
 ];
 
 // ── Others (now its own column) ─────────────────────────────────────

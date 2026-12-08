@@ -209,26 +209,6 @@ for (let i = ROUTES.length - 1; i >= 0; i--) {
   if (i !== -1) { ROUTES.splice(i, 1); ROUTES.push('/'); }
 }
 
-// SANITY_DISCOVERY: articles live in Sanity and are not auto-discovered, so fetch slugs at build time (node has no CORS)
-async function discoverSanityRoutes() {
-  try {
-    const q = encodeURIComponent('*[_type=="article" && defined(slug.current)].slug.current');
-    const res = await fetch('https://5q5grbf2.api.sanity.io/v2021-06-07/data/query/production?query=' + q);
-    if (!res.ok) throw new Error('HTTP ' + res.status);
-    const { result } = await res.json();
-    let added = 0;
-    for (const slug of result || []) {
-      const route = '/resources/' + slug;
-      if (!ROUTES.includes(route)) { ROUTES.push(route); added++; }
-    }
-    const i = ROUTES.indexOf('/');
-    if (i !== -1) { ROUTES.splice(i, 1); ROUTES.push('/'); }
-    console.log('✓ Sanity: ' + (result || []).length + ' articles, ' + added + ' new routes added');
-  } catch (e) {
-    console.warn('  ! Sanity discovery failed: ' + e.message + ' (continuing with existing routes)');
-  }
-}
-
 function startServer() {
   return new Promise((resolve) => {
     const server = http.createServer((req, res) =>
@@ -415,7 +395,6 @@ async function run() {
     SHELL_HTML = SHELL_HTML.replace('</head>', '    <meta name="robots" content="noindex, follow" />\n  </head>');
     writeFileSync(join(DIST_DIR, 'app-shell.html'), SHELL_HTML, 'utf-8');
   }
-  await discoverSanityRoutes();
   const server = await startServer();
   const browser = await launchBrowser();
 

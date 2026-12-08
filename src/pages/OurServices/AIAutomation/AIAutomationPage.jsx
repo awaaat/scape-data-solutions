@@ -221,7 +221,7 @@ export default function AIAutomationPage() {
       desc: (
         <>
           <p>Deploy AI-powered automation that thinks, learns, and adapts. Transform manual workflows into intelligent processes that run themselves.</p>
-          <p><Link to="/services/workflow-automation">Learn more →</Link></p>
+          <p><Link to="/services/chatbot-development">Learn more →</Link></p>
         </>
       )
     },
@@ -230,7 +230,7 @@ export default function AIAutomationPage() {
       desc: (
         <>
           <p>Deploy autonomous AI agents that handle customer inquiries, process data, and execute complex business logic 24/7.</p>
-          <p><Link to="/services/ai-agents">Explore AI Agents →</Link></p>
+          <p><Link to="/services/llm-development">Explore AI Agents →</Link></p>
         </>
       )
     },
@@ -239,7 +239,7 @@ export default function AIAutomationPage() {
       desc: (
         <>
           <p>Gain real‑time insights with AI‑driven analytics that predict trends, detect anomalies, and prescribe actions.</p>
-          <p><Link to="/services/intelligent-analytics">See Intelligent Analytics →</Link></p>
+          <p><Link to="/services/predictive-analytics">See Intelligent Analytics →</Link></p>
         </>
       )
     }
@@ -255,25 +255,25 @@ export default function AIAutomationPage() {
     {
       badge: "Case Study",
       title: "How Acme Corp automated their supply chain with Scape AI",
-      link: "/case-studies/acme-corp",
+      link: "/portfolio",
       linkText: "Read the story"
     },
     {
       badge: "Guide",
       title: "The Ultimate Guide to AI Workflow Automation",
-      link: "/resources/ai-workflow-guide",
+      link: "/resources",
       linkText: "Download now"
     },
     {
       badge: "Webinar",
       title: "On‑Demand: Building Your Automation Roadmap",
-      link: "/resources/automation-roadmap-webinar",
+      link: "/resources",
       linkText: "Watch now"
     },
     {
       badge: "Whitepaper",
       title: "The ROI of AI Automation: A Data‑Driven Approach",
-      link: "/resources/ai-roi-whitepaper",
+      link: "/resources",
       linkText: "Get the whitepaper"
     }
   ];

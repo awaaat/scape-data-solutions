@@ -5,7 +5,6 @@ import { ArrowRight } from "lucide-react";
 import Navbar from "../../components/Navbar/Navbar";
 import Footer from "../../components/Footer/Footer";
 import SEO from "../../components/SEO/SEO";
-import { getAllArticles } from "../../services/articles";
 import { quartoArticlesList } from "../../data/quartoArticlesIndex";
 import styles from "./ResourcesPage.module.css";
 import { orderUrl, orderLabel } from "../../components/OrderPush/orderLinks";
@@ -50,17 +49,10 @@ const ResourcesPage = () => {
     window.scrollTo({ top: 0, behavior: "instant" });
     setLoading(true);
     setLoadError(false);
-    getAllArticles()
-      .then((data) => {
-        const sanityArticles = Array.isArray(data) ? data : [];
-        setArticles([...quartoArticlesList, ...sanityArticles]);
-      })
-      .catch((err) => {
-        console.error("Failed to load articles:", err);
-        setArticles(quartoArticlesList);
-        setLoadError(true);
-      })
-      .finally(() => setLoading(false));
+    setArticles(
+      [...quartoArticlesList].sort((a, b) => String(b.publishDate).localeCompare(String(a.publishDate)))
+    );
+    setLoading(false);
   }, []);
 
   const categories = useMemo(
@@ -73,13 +65,14 @@ const ResourcesPage = () => {
   const location = useLocation();
   useEffect(() => {
     const params = new URLSearchParams(location.search);
+    new URLSearchParams((location.hash || "").replace(/^#/, "")).forEach((v, k) => { if (!params.has(k)) params.set(k, v); });
     const catParam = (params.get("category") || "").toLowerCase();
     if (!catParam) return;
     const match = categories.find(
       (c) => c.toLowerCase() === catParam || c.toLowerCase().includes(catParam) || catParam.includes(c.toLowerCase())
     );
     if (match) setActiveCategory(match);
-  }, [location.search, categories]);
+  }, [location.search, location.hash, categories]);
   const filteredArticles = useMemo(
     () =>
       activeCategory === "All"
